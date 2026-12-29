@@ -19,25 +19,60 @@ I want this repository to serve as a prediction archive; it is supposed to show 
 https://garymarcus.substack.com/p/six-or-seven-predictions-for-ai-2026  
 ISO date: 2025-12-20
 
+<details>
+<summary>View source text in reader mode</summary>
+
+![Extract from the source for Gary Marcus, 2025-12-20](screenshots/gary-marcus/2025-12-20-001.png)
+
+</details>
+
 #### Self-driving cars will operate in few cities and only in good environmental conditions
 "...limited to a modest number of cities..."  
 https://garymarcus.substack.com/p/25-ai-predictions-for-2025-from-marcus  
 ISO date: 2025-01-01
+
+<details>
+<summary>View source text in reader mode</summary>
+
+![Extract from the source for Gary Marcus, 2025-01-01](screenshots/gary-marcus/2025-01-01-002.png)
+
+</details>
 
 #### Usage of the OpenAI o3 model will be limited
 "Few companies (and even fewer consumers) will adopt o3 at wide scale..."  
 https://garymarcus.substack.com/p/25-ai-predictions-for-2025-from-marcus  
 ISO date: 2025-01-01
 
+<details>
+<summary>View source text in reader mode</summary>
+
+![Extract from the source for Gary Marcus, 2025-01-01](screenshots/gary-marcus/2025-01-01-003.png)
+
+</details>
+
 #### Companies will continue experimenting with Artificial Intelligence, but they will hesitate to deploy it at scale
 "...adoption [...] will continue to be tentative."  
 https://garymarcus.substack.com/p/25-ai-predictions-for-2025-from-marcus  
 ISO date: 2025-01-01
 
+<details>
+<summary>View source text in reader mode</summary>
+
+![Extract from the source for Gary Marcus, 2025-01-01](screenshots/gary-marcus/2025-01-01-004.png)
+
+</details>
+
 #### Valuations of major AI companies could start falling in 2025
 "2025 could well be the year in which valuations for major AI companies start to fall."  
 https://garymarcus.substack.com/p/25-ai-predictions-for-2025-from-marcus  
 ISO date: 2025-01-01
+
+<details>
+<summary>View source text in reader mode</summary>
+
+![Extract from the source for Gary Marcus, 2025-01-01](screenshots/gary-marcus/2025-01-01-005.png)
+
+</details>
 
 ### 2024
 
@@ -46,20 +81,48 @@ ISO date: 2025-01-01
 https://www.techpolicy.press/gary-marcus-wants-to-tame-silicon-valley/  
 ISO date: 2024-09-22
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Gary Marcus, 2024-09-22](screenshots/gary-marcus/2024-09-22-006.png)
+
+</details>
+
 #### The generative AI bubble will probably burst by the end of 2024
 "... the collapse of the generative AI bubble - in a financial sense - appears imminent, likely before the end of the calendar year."  
 https://garymarcus.substack.com/p/why-the-collapse-of-the-generative  
 ISO date: 2024-08-03
+
+<details>
+<summary>View source text in reader mode</summary>
+
+![Extract from the source for Gary Marcus, 2024-08-03](screenshots/gary-marcus/2024-08-03-007.png)
+
+</details>
 
 #### GPT-5 will still hallucinate
 "Gary Marcus is still betting that GPT-5 will continue to hallucinate and make a bunch of wacky errors, whenever it finally drops."  
 https://garymarcus.substack.com/p/gpt-5-now-arriving-gate-8-gate-9  
 ISO date: 2024-06-21
 
+<details>
+<summary>View source text in reader mode</summary>
+
+![Extract from the source for Gary Marcus, 2024-06-21](screenshots/gary-marcus/2024-06-21-008.png)
+
+</details>
+
 #### The OpenAI voice assistant will never work as reliably as the demo
 "And of course I daresay the demo was just a demo, one that will never work robustly as advertised, but that too is a story for another day."  
 https://garymarcus.substack.com/p/the-openai-board-was-right  
 ISO date: 2024-05-21
+
+<details>
+<summary>View source text in reader mode</summary>
+
+![Extract from the source for Gary Marcus, 2024-05-21](screenshots/gary-marcus/2024-05-21-009.png)
+
+</details>
 
 ### 2023
 
@@ -67,6 +130,13 @@ ISO date: 2024-05-21
 "My own skepticism has limits. I do think we will eventually reach AGI (artificial general intelligence), and quite possibly before the end of this century."  
 https://garymarcus.substack.com/p/agi-will-not-happen-in-your-lifetime  
 ISO date: 2023-01-22
+
+<details>
+<summary>View source text in reader mode</summary>
+
+![Extract from the source for Gary Marcus, 2023-01-22](screenshots/gary-marcus/2023-01-22-010.png)
+
+</details>
 
 ## Ed Zitron
 
@@ -77,70 +147,170 @@ ISO date: 2023-01-22
 https://carnegieendowment.org/podcasts/the-world-unpacked/ais-biggest-skeptic-sees-a-bubble  
 ISO date: 2025-11-21
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ed Zitron, 2025-11-21](screenshots/ed-zitron/2025-11-21-011.png)
+
+</details>
+
 #### The generative AI bubble will burst by the end of Q2 2026
 "No later than Q2 2026."  
 https://www.youtube.com/watch?v=Tz71pIWbFyc&t=3219s  
 ISO date: 2025-10-22
+
+<details>
+<summary>View video frame and closed captions</summary>
+
+![Video frame and closed captions for Ed Zitron, 2025-10-22](screenshots/ed-zitron/2025-10-22-012.png)
+
+[Seattle Channel recording](https://www.seattlechannel.org/videos?videoid=x182174) | [Closed captions](https://www.seattlechannel.org/documents/seattlechannel/closedcaption/2025/misc_enshit_5012524.srt)
+
+</details>
 
 #### LLMs will only improve their answers by increasing token generation
 "As a result, all the "gains" from "powerful new models" come from burning more and more tokens."  
 https://www.wheresyoured.at/how-to-argue-with-an-ai-booster/  
 ISO date: 2025-08-25
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ed Zitron, 2025-08-25](screenshots/ed-zitron/2025-08-25-013.png)
+
+</details>
+
 #### Cursor is unlikely to sell for 10 billion USD or more
 "I just don't see how Cursor survives, let alone exits [...] Is Cursor worth 10 billion USD? Nope!"  
 https://www.wheresyoured.at/ai-is-a-money-trap/  
 ISO date: 2025-08-06
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ed Zitron, 2025-08-06](screenshots/ed-zitron/2025-08-06-014.png)
+
+</details>
 
 #### Cursor is unlikely to survive
 "I am not trying to be dramatic, but it's pretty easy to come to the conclusion that Cursor is going to die."  
 https://bsky.app/profile/edzitron.com/post/3lsw4vatg3k2b  
 ISO date: 2025-07-01
 
+<details>
+<summary>View Bluesky post summary</summary>
+
+![Bluesky post for Ed Zitron, 2025-07-01](screenshots/ed-zitron/2025-07-01-015.png)
+
+</details>
+
 #### Cohere is unlikely to survive
 "I do not know how you come away from this story and not think Cohere is going to die."  
 https://bsky.app/profile/edzitron.com/post/3lpa2ribssc2g  
 ISO date: 2025-05-15
+
+<details>
+<summary>View Bluesky post summary</summary>
+
+![Bluesky post for Ed Zitron, 2025-05-15](screenshots/ed-zitron/2025-05-15-016.png)
+
+</details>
 
 #### The largest cloud providers are cutting capital spending
 "I dunno man, all of this sure seems like the hyperscalers are reducing their capital expenditures ..."  
 https://www.wheresyoured.at/reality-check/  
 ISO date: 2025-04-28
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ed Zitron, 2025-04-28](screenshots/ed-zitron/2025-04-28-017.png)
+
+</details>
+
 #### Generative AI will do little more than it already can
 "It also, at this point, is pretty obvious that generative AI isn't going to do much more than it does today."  
 https://www.wheresyoured.at/reality-check/  
 ISO date: 2025-04-28
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ed Zitron, 2025-04-28](screenshots/ed-zitron/2025-04-28-018.png)
+
+</details>
 
 #### CoreWeave will struggle to last another six months
 "Furthermore, CoreWeave's underlying financials are so dramatically unstable that it's unclear how this company will last the next six months."  
 https://www.wheresyoured.at/core-incompetency/  
 ISO date: 2025-03-17
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ed Zitron, 2025-03-17](screenshots/ed-zitron/2025-03-17-019.png)
+
+</details>
+
 #### CoreWeave will raise about 4 billion USD if it goes public
 "If CoreWeave makes it to IPO [...] it will raise about 4 billion USD..."  
 https://www.wheresyoured.at/core-incompetency/  
 ISO date: 2025-03-17
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ed Zitron, 2025-03-17](screenshots/ed-zitron/2025-03-17-020.png)
+
+</details>
 
 #### Calling Orion GPT-4.5 suggests OpenAI has hit a technical limit
 "Sam Altman deputizing Orion from GPT-5 to GPT-4.5 suggests that OpenAI has hit a wall with making its next model ..."  
 https://www.wheresyoured.at/wheres-the-money/  
 ISO date: 2025-02-24
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ed Zitron, 2025-02-24](screenshots/ed-zitron/2025-02-24-021.png)
+
+</details>
+
 #### Google's goal of 500 million Gemini users by the end of 2025 is unrealistic
 "... a number so unrealistic that someone at Google should have been fired, and that someone is Sundar Pichai."  
 https://www.wheresyoured.at/wheres-the-money/  
 ISO date: 2025-02-24
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ed Zitron, 2025-02-24](screenshots/ed-zitron/2025-02-24-022.png)
+
+</details>
 
 #### Anthropic is unlikely to reach 34.5 billion USD in revenue in 2027
 "... estimating that it'd make 34.5 billion USD in revenue in 2027 [...] This is laughable on many levels ..."  
 https://www.wheresyoured.at/longcon/  
 ISO date: 2025-02-17
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ed Zitron, 2025-02-17](screenshots/ed-zitron/2025-02-17-023.png)
+
+</details>
+
 #### DeepSeek will force OpenAI and Anthropic to lower their API prices
 "OpenAI and Anthropic will now have to either drop the price of accessing their models, and potentially even the cost of their subscriptions."  
 https://www.wheresyoured.at/deep-impact/  
 ISO date: 2025-01-29
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ed Zitron, 2025-01-29](screenshots/ed-zitron/2025-01-29-024.png)
+
+</details>
 
 ### 2024
 
@@ -149,60 +319,144 @@ ISO date: 2025-01-29
 https://www.wheresyoured.at/oai-business/  
 ISO date: 2024-10-02
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ed Zitron, 2024-10-02](screenshots/ed-zitron/2024-10-02-025.png)
+
+</details>
+
 #### OpenAI's growth will slow sharply as 2025 begins
 "... growth is already slowing, and will slow dramatically as we enter the new year."  
 https://www.wheresyoured.at/oai-business/  
 ISO date: 2024-10-02
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ed Zitron, 2024-10-02](screenshots/ed-zitron/2024-10-02-026.png)
+
+</details>
 
 #### Microsoft and Google's earnings reports will likely dampen interest in ChatGPT
 "... likely depressing market interest in ChatGPT writ large."  
 https://www.wheresyoured.at/oai-business/  
 ISO date: 2024-10-02
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ed Zitron, 2024-10-02](screenshots/ed-zitron/2024-10-02-027.png)
+
+</details>
+
 #### If tech giants and investors haven't found a use for AI that many people will pay for, they won't
 "If the combined forces of every venture capitalist and big tech hyperscaler have yet to come up with a meaningful use case that lots of people will actually pay for, there isn't one coming."  
 https://www.wheresyoured.at/subprimeai/  
 ISO date: 2024-09-16
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ed Zitron, 2024-09-16](screenshots/ed-zitron/2024-09-16-028.png)
+
+</details>
 
 #### Spending another 150 billion USD on language models will not give them new capabilities
 "Large Language Models [...] are not going to magically sprout new capabilities ..."  
 https://www.wheresyoured.at/subprimeai/  
 ISO date: 2024-09-16
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ed Zitron, 2024-09-16](screenshots/ed-zitron/2024-09-16-029.png)
+
+</details>
+
 #### OpenAI will need to raise more money within three to six months
 "In a more realistic case, I believe OpenAI has to raise within the next 3-6 months ..."  
 https://www.wheresyoured.at/to-serve-altman/  
 ISO date: 2024-07-29
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ed Zitron, 2024-07-29](screenshots/ed-zitron/2024-07-29-030.png)
+
+</details>
 
 #### Generative AI models are making no gains in energy efficiency
 "Generative AI models aren't getting more energy-efficient, nor are they getting more "powerful" in a way that would increase their functionality ..."  
 https://www.wheresyoured.at/put-up-or-shut-up/  
 ISO date: 2024-07-16
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ed Zitron, 2024-07-16](screenshots/ed-zitron/2024-07-16-031.png)
+
+</details>
+
 #### Sam Altman will push OpenAI to sell to as many industries as possible
 "He will push OpenAI to grow and sell into as many industries as possible ..."  
 https://www.wheresyoured.at/false-prophet/  
 ISO date: 2024-06-11
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ed Zitron, 2024-06-11](screenshots/ed-zitron/2024-06-11-032.png)
+
+</details>
 
 #### There isn't enough high-quality training data for AI to keep improving
 "In essence, the AI boom requires more high-quality data than currently exists to progress past the point we're currently at..."  
 https://www.wheresyoured.at/bubble-trouble/  
 ISO date: 2024-04-04
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ed Zitron, 2024-04-04](screenshots/ed-zitron/2024-04-04-033.png)
+
+</details>
+
 #### AI has nine months to prove its worth before big tech revenues take a hit
 "I believe that artificial intelligence has three quarters to prove itself before the apocalypse comes [...] savaging the revenues of the biggest companies in tech."  
 https://www.wheresyoured.at/peakai/  
 ISO date: 2024-03-18
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ed Zitron, 2024-03-18](screenshots/ed-zitron/2024-03-18-034.png)
+
+</details>
 
 #### AI hallucinations will never be solved
 "Hallucinations are not going away."  
 https://www.wheresyoured.at/peakai/  
 ISO date: 2024-03-18
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ed Zitron, 2024-03-18](screenshots/ed-zitron/2024-03-18-035.png)
+
+</details>
+
 #### Generative AI is almost at its limits in terms of capability and accuracy
 "I believe we're reaching the upper limits about what generative AI can do and how accurate its outputs can be ..."  
 https://www.wheresyoured.at/sam-altman-fried/  
 ISO date: 2024-02-19
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ed Zitron, 2024-02-19](screenshots/ed-zitron/2024-02-19-036.png)
+
+</details>
 
 ## Grady Booch
 
@@ -213,20 +467,48 @@ ISO date: 2024-02-19
 https://www.infoq.com/podcasts/craft-software-architecture/  
 ISO date: 2026-02-11
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Grady Booch, 2026-02-11](screenshots/grady-booch/2026-02-11-037.png)
+
+</details>
+
 #### Some fields will always be too specialized to justify training a language model
 "...there will always be on the edge these kinds of things, which is economically not viable to train any of the large language models on..."  
 https://www.infoq.com/podcasts/craft-software-architecture/  
 ISO date: 2026-02-11
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Grady Booch, 2026-02-11](screenshots/grady-booch/2026-02-11-038.png)
+
+</details>
 
 #### AI won't be able to do a software engineer's entire job by January 2027
 "I think he's profoundly wrong [...] Is it going to eliminate software engineering? No."  
 https://www.usetranscribe.io/yt/OfMAtaocvJw/third-golden-age-software  
 ISO date: 2026-02-04
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Grady Booch, 2026-02-04](screenshots/grady-booch/2026-02-04-039.png)
+
+</details>
+
 #### A new generation of hobbyists will use AI to build software for themselves
 "...automate things you could not have afforded to do today. [...] Great ideas will come from it."  
 https://www.usetranscribe.io/yt/OfMAtaocvJw/third-golden-age-software  
 ISO date: 2026-02-04
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Grady Booch, 2026-02-04](screenshots/grady-booch/2026-02-04-040.png)
+
+</details>
 
 ### 2023
 
@@ -234,6 +516,13 @@ ISO date: 2026-02-04
 "AGI will not happen in your lifetime. Or in the lifetime of your children. Or in the lifetime of your children's children."  
 https://garymarcus.substack.com/p/agi-will-not-happen-in-your-lifetime  
 ISO date: 2023-01-17
+
+<details>
+<summary>View source text in reader mode</summary>
+
+![Extract from the source for Grady Booch, 2023-01-17](screenshots/grady-booch/2023-01-17-041.png)
+
+</details>
 
 ## Yann LeCun
 
@@ -244,6 +533,13 @@ ISO date: 2023-01-17
 https://view.asiae.co.kr/en/article/2025102711524920018  
 ISO date: 2025-10-27
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Yann LeCun, 2025-10-27](screenshots/yann-lecun/2025-10-27-042.png)
+
+</details>
+
 ### 2024
 
 #### Large language models alone won't lead to AGI
@@ -251,10 +547,24 @@ ISO date: 2025-10-27
 https://techcrunch.com/2024/10/12/metas-yann-lecun-says-worries-about-a-i-s-existential-threat-are-complete-b-s/  
 ISO date: 2024-10-12
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Yann LeCun, 2024-10-12](screenshots/yann-lecun/2024-10-12-043.png)
+
+</details>
+
 #### In a few years, many AI systems will plan their answers before putting them into words
 "I think there's going to be a lot of systems over the next few years that are going to have this capability..."  
 https://lexfridman.com/?p=5821  
 ISO date: 2024-03-07
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Yann LeCun, 2024-03-07](screenshots/yann-lecun/2024-03-07-044.png)
+
+</details>
 
 ### 2023
 
@@ -262,6 +572,13 @@ ISO date: 2024-03-07
 "Open source AI models will soon become unbeatable. Period."  
 https://manifold.markets/EliezerYudkowsky/is-lecun-right-that-opensource-ai-w  
 ISO date: 2023-10-14
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Yann LeCun, 2023-10-14](screenshots/yann-lecun/2023-10-14-045.png)
+
+</details>
 
 ## Geoffrey Hinton
 
@@ -272,15 +589,36 @@ ISO date: 2023-10-14
 https://www.businessinsider.com/godfather-of-ai-geoffrey-hinton-2026-job-losses-2025-12  
 ISO date: 2025-12-28
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Geoffrey Hinton, 2025-12-28](screenshots/geoffrey-hinton/2025-12-28-046.png)
+
+</details>
+
 #### Within a few years, AI will be able to handle software projects that take months
 "In a few years' time, it'll be able to do software engineering projects that are months long..."  
 https://www.businessinsider.com/godfather-of-ai-geoffrey-hinton-2026-job-losses-2025-12  
 ISO date: 2025-12-28
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Geoffrey Hinton, 2025-12-28](screenshots/geoffrey-hinton/2025-12-28-047.png)
+
+</details>
+
 #### Legal assistants and paralegals won't be needed much longer
 "Someone like a legal assistant or paralegal - they're not going to be needed for very long."  
 https://www.legalcheek.com/2025/06/godfather-of-ai-thinks-tech-wont-hurt-plumbers-but-could-spell-trouble-for-paralegals/  
 ISO date: 2025-06-16
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Geoffrey Hinton, 2025-06-16](screenshots/geoffrey-hinton/2025-06-16-048.png)
+
+</details>
 
 ### 2024
 
@@ -289,6 +627,13 @@ ISO date: 2025-06-16
 https://aiforgood.itu.int/geoffrey-hinton-at-ai-for-good-summit-balancing-ais-transformative-potential-with-ethical-concerns/  
 ISO date: 2024-05-30
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Geoffrey Hinton, 2024-05-30](screenshots/geoffrey-hinton/2024-05-30-049.png)
+
+</details>
+
 ### 2023
 
 #### The US won't pass a law requiring labels on fake images and videos
@@ -296,10 +641,24 @@ ISO date: 2024-05-30
 https://asianews.network/geoffrey-hinton-godfather-of-ai-warns-of-combat-robots-and-tailored-fake-news/  
 ISO date: 2023-12-08
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Geoffrey Hinton, 2023-12-08](screenshots/geoffrey-hinton/2023-12-08-050.png)
+
+</details>
+
 #### AI labs won't pause work on systems more powerful than GPT-4 for six months
 "I thought it was completely unrealistic. [...] There's no way that's going to be stopped."  
 https://www.pbs.org/video/godfather-of-ai-warns-of-the-existential-threat-of-ai-lj1i1c/  
 ISO date: 2023-05-09
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Geoffrey Hinton, 2023-05-09](screenshots/geoffrey-hinton/2023-05-09-051.png)
+
+</details>
 
 ## Timnit Gebru
 
@@ -310,15 +669,36 @@ ISO date: 2023-05-09
 https://cnn-transcripts.vercel.app/transcripts/amanpour/2026-12-01/segment-01  
 ISO date: 2026-12-01
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Timnit Gebru, 2026-12-01](screenshots/timnit-gebru/2026-12-01-052.png)
+
+</details>
+
 #### AI companies won't pause development while competing with China
 "They're not going to pause."  
 https://www.thenerdreich.com/the-real-danger-of-ai-w-timnit-gebru/  
 ISO date: 2026-11-05
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Timnit Gebru, 2026-11-05](screenshots/timnit-gebru/2026-11-05-053.png)
+
+</details>
+
 #### AI companies will resist disclosing where their training data comes from
 "I'm gonna tell you that they will fight tooth and nail to do the simple thing of documenting data."  
 https://www.wired.com/story/the-big-interview-podcast-timnit-gebru/  
 ISO date: 2026-09-29
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Timnit Gebru, 2026-09-29](screenshots/timnit-gebru/2026-09-29-054.png)
+
+</details>
 
 ### 2023
 
@@ -326,6 +706,13 @@ ISO date: 2026-09-29
 "In terms of these tools, if they have to be ethical, many of these organizations will decide it's not worth it..."  
 https://stanforddaily.com/2023/02/15/utopia-for-whom-timnit-gebru-on-the-dangers-of-artificial-general-intelligence/  
 ISO date: 2023-02-15
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Timnit Gebru, 2023-02-15](screenshots/timnit-gebru/2023-02-15-055.png)
+
+</details>
 
 ## Emily Bender
 
@@ -336,15 +723,36 @@ ISO date: 2023-02-15
 https://share.transistor.fm/s/c7c2c731  
 ISO date: 2025-08-12
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Emily Bender, 2025-08-12](screenshots/emily-bender/2025-08-12-056.png)
+
+</details>
+
 #### Bender had expected the US government to promote automation as a way to make public services fairer
 "I was expecting the most likely thing to be we're going to sell you this automation as more objective, fairer..."  
 https://www.techpolicy.press/taking-on-the-ai-con/  
 ISO date: 2025-06-01
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Emily Bender, 2025-06-01](screenshots/emily-bender/2025-06-01-057.png)
+
+</details>
+
 #### AI will make people's jobs worse, says Bender's coauthor Alex Hanna
 "AI is not going to take your job but it will make your job shittier."  
 https://www.techpolicy.press/taking-on-the-ai-con/  
 ISO date: 2025-06-01
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Emily Bender, 2025-06-01](screenshots/emily-bender/2025-06-01-058.png)
+
+</details>
 
 ### 2023
 
@@ -352,6 +760,13 @@ ISO date: 2025-06-01
 "This isn't fixable [...] It's inherent in the mismatch between the technology and the proposed use cases."  
 https://fortune.com/2023/08/01/can-ai-chatgpt-hallucinations-be-fixed-experts-doubt-altman-openai/  
 ISO date: 2023-08-01
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Emily Bender, 2023-08-01](screenshots/emily-bender/2023-08-01-059.png)
+
+</details>
 
 ## Paris Marx
 
@@ -362,20 +777,48 @@ ISO date: 2023-08-01
 https://disconnect.blog/roundup-elon-musks-dream-of-robot-slaves-isnt-coming-soon/  
 ISO date: 2024-10-13
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Paris Marx, 2024-10-13](screenshots/paris-marx/2024-10-13-060.png)
+
+</details>
+
 #### Musk is likely to miss his robotaxi target again
 "Back in 2019, Musk announced a million robotaxis would be on the road in 2020. They never arrived then, and likely won't this time either."  
 https://disconnect.blog/elon-musks-cybercab-recycles-a-decade-broken-promises/  
 ISO date: 2024-10-11
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Paris Marx, 2024-10-11](screenshots/paris-marx/2024-10-11-061.png)
+
+</details>
 
 #### A correction in tech stocks is inevitable, but its timing and size are uncertain
 "The question isn't whether there will be a market correction, but when it will happen..."  
 https://disconnect.blog/what-comes-after-the-ai-crash/  
 ISO date: 2024-08-16
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Paris Marx, 2024-08-16](screenshots/paris-marx/2024-08-16-062.png)
+
+</details>
+
 #### Cloud providers will probably scale back their data center plans after the AI crash
 "...major cloud providers will likely rein in their expansion plans [...] they won't cancel them completely."  
 https://disconnect.blog/what-comes-after-the-ai-crash/  
 ISO date: 2024-08-16
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Paris Marx, 2024-08-16](screenshots/paris-marx/2024-08-16-063.png)
+
+</details>
 
 ### 2023
 
@@ -383,6 +826,13 @@ ISO date: 2024-08-16
 "But adopting generative AI will require a lot more of those data centers to be built around the world."  
 https://disconnect.blog/the-chatgpt-revolution-is-another/  
 ISO date: 2023-07-27
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Paris Marx, 2023-07-27](screenshots/paris-marx/2023-07-27-064.png)
+
+</details>
 
 ## Brian Merchant
 
@@ -393,20 +843,48 @@ ISO date: 2023-07-27
 https://www.bloodinthemachine.com/p/the-great-degeneration-is-this-the  
 ISO date: 2024-08-06
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Brian Merchant, 2024-08-06](screenshots/brian-merchant/2024-08-06-065.png)
+
+</details>
+
 #### AI partnerships will end or focus on a few niche applications
 "AI partnerships shall fall away..."  
 https://www.bloodinthemachine.com/p/the-great-degeneration-is-this-the  
 ISO date: 2024-08-06
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Brian Merchant, 2024-08-06](screenshots/brian-merchant/2024-08-06-066.png)
+
+</details>
 
 #### Google, Microsoft and Meta will probably keep spending billions on AI for another year or two
 "...my guess is that will last another year or two as well..."  
 https://www.bloodinthemachine.com/p/the-great-degeneration-is-this-the  
 ISO date: 2024-08-06
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Brian Merchant, 2024-08-06](screenshots/brian-merchant/2024-08-06-067.png)
+
+</details>
+
 #### Most AI startups valued below 1 billion USD will disappear unless they're too big to fail
 "Most of the AI startups that did not attain unicorn/too-big-to-fail status will evaporate into the wind."  
 https://www.bloodinthemachine.com/p/the-great-degeneration-is-this-the  
 ISO date: 2024-08-06
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Brian Merchant, 2024-08-06](screenshots/brian-merchant/2024-08-06-068.png)
+
+</details>
 
 ## Cory Doctorow
 
@@ -417,20 +895,48 @@ ISO date: 2024-08-06
 https://pluralistic.net/2025/09/27/econopocalypse/  
 ISO date: 2025-09-27
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Cory Doctorow, 2025-09-27](screenshots/cory-doctorow/2025-09-27-069.png)
+
+</details>
+
 #### When the AI bubble bursts, many planned data centers will never open and many existing ones will close
 "Many planned data-centers will never be opened. Many existing data-centers will be shuttered."  
 https://pluralistic.net/2025/09/11/vulgar-thatcherism/  
 ISO date: 2025-09-11
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Cory Doctorow, 2025-09-11](screenshots/cory-doctorow/2025-09-11-070.png)
+
+</details>
 
 #### GPUs will be cheap when the AI bubble bursts
 "...there will be stellar bargains on GPUs..."  
 https://pluralistic.net/2025/09/11/vulgar-thatcherism/  
 ISO date: 2025-09-11
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Cory Doctorow, 2025-09-11](screenshots/cory-doctorow/2025-09-11-071.png)
+
+</details>
+
 #### Phones and computers will come with tools to transcribe audio and remove people from photos
 "Your computer or phone will be able to transcribe audio and do cool image-editing stuff [...] as a standard feature."  
 https://pluralistic.net/2025/09/11/vulgar-thatcherism/  
 ISO date: 2025-09-11
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Cory Doctorow, 2025-09-11](screenshots/cory-doctorow/2025-09-11-072.png)
+
+</details>
 
 ### 2023
 
@@ -438,6 +944,13 @@ ISO date: 2025-09-11
 "The odds are stacked against the long-term survival of high-value, risk-intolerant AI applications."  
 https://pluralistic.net/2023/12/19/bubblenomics/  
 ISO date: 2023-12-19
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Cory Doctorow, 2023-12-19](screenshots/cory-doctorow/2023-12-19-073.png)
+
+</details>
 
 ## Melanie Mitchell
 
@@ -448,20 +961,48 @@ ISO date: 2023-12-19
 https://santafe.edu/culture/podcasts/episode-6-ais-changing-seasons?tab=transcript  
 ISO date: 2024-12-04
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Melanie Mitchell, 2024-12-04](screenshots/melanie-mitchell/2024-12-04-074.png)
+
+</details>
+
 #### People may redefine AGI until they can claim to have achieved it
 "...AGI is one of those things that might get defined into existence..."  
 https://santafe.edu/culture/podcasts/episode-6-ais-changing-seasons?tab=transcript  
 ISO date: 2024-12-04
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Melanie Mitchell, 2024-12-04](screenshots/melanie-mitchell/2024-12-04-075.png)
+
+</details>
 
 #### AI is unlikely to take over from artists anytime soon
 "I don't think that art will be taken over by AI [...] any time soon..."  
 https://santafe.edu/culture/podcasts/episode-6-ais-changing-seasons?tab=transcript  
 ISO date: 2024-12-04
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Melanie Mitchell, 2024-12-04](screenshots/melanie-mitchell/2024-12-04-076.png)
+
+</details>
+
 #### Over the next decade, researchers may find ways to train AI with less data and energy
 "...reduce this ridiculous dependence on so much data, so much energy..."  
 https://santafe.edu/culture/podcasts/episode-6-ais-changing-seasons?tab=transcript  
 ISO date: 2024-12-04
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Melanie Mitchell, 2024-12-04](screenshots/melanie-mitchell/2024-12-04-077.png)
+
+</details>
 
 ## Adam Conover
 
@@ -472,20 +1013,48 @@ ISO date: 2024-12-04
 https://www.fastmail.com/digitalcitizen/the-future-of-ai-with-wga-strike-leader-adam-conover/  
 ISO date: 2023-09-13
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Adam Conover, 2023-09-13](screenshots/adam-conover/2023-09-13-078.png)
+
+</details>
+
 #### Using a large language model for any critical task is unrealistic
 "The idea that you're going to use a large language model for anything mission critical, for any purpose, is a fantasy."  
 https://www.fastmail.com/digitalcitizen/the-future-of-ai-with-wga-strike-leader-adam-conover/  
 ISO date: 2023-09-13
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Adam Conover, 2023-09-13](screenshots/adam-conover/2023-09-13-079.png)
+
+</details>
 
 #### The public will reject widespread automation of screenwriting
 "...reject this being done on a wider scale."  
 https://www.fastmail.com/digitalcitizen/the-future-of-ai-with-wga-strike-leader-adam-conover/  
 ISO date: 2023-09-13
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Adam Conover, 2023-09-13](screenshots/adam-conover/2023-09-13-080.png)
+
+</details>
+
 #### AI is unlikely to take over writing movies
 "I'm not actually worried about AI writing movies."  
 https://www.fastmail.com/digitalcitizen/the-future-of-ai-with-wga-strike-leader-adam-conover/  
 ISO date: 2023-09-13
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Adam Conover, 2023-09-13](screenshots/adam-conover/2023-09-13-081.png)
+
+</details>
 
 ## Terence Tao
 
@@ -496,10 +1065,24 @@ ISO date: 2023-09-13
 https://www.dwarkesh.com/p/terence-tao  
 ISO date: 2026-03-20
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Terence Tao, 2026-03-20](screenshots/terence-tao/2026-03-20-082.png)
+
+</details>
+
 #### AI will make it easy to produce many versions of the same math paper
 "One thing that will change quite a bit in the near future is how we write papers."  
 https://www.dwarkesh.com/p/terence-tao  
 ISO date: 2026-03-20
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Terence Tao, 2026-03-20](screenshots/terence-tao/2026-03-20-083.png)
+
+</details>
 
 ### 2024
 
@@ -508,10 +1091,24 @@ ISO date: 2026-03-20
 https://www.theatlantic.com/technology/archive/2024/10/terence-tao-ai-interview/680153/  
 ISO date: 2024-10-04
 
+<details>
+<summary>View source text in reader mode</summary>
+
+![Extract from the source for Terence Tao, 2024-10-04](screenshots/terence-tao/2024-10-04-084.png)
+
+</details>
+
 #### Research at the frontiers of mathematics will always need both people and AI
 "I think at the frontier, we will always need humans and AI. They have complementary strengths."  
 https://www.theatlantic.com/technology/archive/2024/10/terence-tao-ai-interview/680153/  
 ISO date: 2024-10-04
+
+<details>
+<summary>View source text in reader mode</summary>
+
+![Extract from the source for Terence Tao, 2024-10-04](screenshots/terence-tao/2024-10-04-085.png)
+
+</details>
 
 ### 2023
 
@@ -519,6 +1116,13 @@ ISO date: 2024-10-04
 "I expect, say, 2026-level AI, when used properly, will be a trustworthy co-author in mathematical research, and in many other fields as well."  
 https://unlocked.microsoft.com/ai-anthology/terence-tao/  
 ISO date: 2023-06-12
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Terence Tao, 2023-06-12](screenshots/terence-tao/2023-06-12-086.png)
+
+</details>
 
 ## Sam Altman
 
@@ -529,30 +1133,74 @@ ISO date: 2023-06-12
 https://techcrunch.com/2025/10/14/sam-altman-says-chatgpt-will-soon-allow-erotica-for-adult-users/  
 ISO date: 2025-10-14
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Sam Altman, 2025-10-14](screenshots/sam-altman/2025-10-14-087.png)
+
+</details>
+
 #### OpenAI had planned to release its open-weight model the week of July 14, 2025
 "we planned to launch our open-weight model next week. we are delaying it..."  
 https://www.businessinsider.com/sam-altman-openai-delay-open-weight-model-run-safety-tests-2025-7  
 ISO date: 2025-07-12
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Sam Altman, 2025-07-12](screenshots/sam-altman/2025-07-12-088.png)
+
+</details>
 
 #### GPT-4.5 will be OpenAI's last model without chain-of-thought reasoning
 "...our last non-chain-of-thought model."  
 https://threadreaderapp.com/thread/1889755723078443244.html  
 ISO date: 2025-02-12
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Sam Altman, 2025-02-12](screenshots/sam-altman/2025-02-12-089.png)
+
+</details>
+
 #### Free ChatGPT users will get unlimited access to standard GPT-5, subject to abuse limits
 "The free tier of ChatGPT will get unlimited chat access to GPT-5 at the standard intelligence setting (!!), subject to abuse thresholds."  
 https://threadreaderapp.com/thread/1889755723078443244.html  
 ISO date: 2025-02-12
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Sam Altman, 2025-02-12](screenshots/sam-altman/2025-02-12-090.png)
+
+</details>
 
 #### OpenAI won't release o3 as a standalone model
 "We will no longer ship o3 as a standalone model."  
 https://www.theverge.com/news/611365/openai-gpt-4-5-roadmap-sam-altman-orion  
 ISO date: 2025-02-12
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Sam Altman, 2025-02-12](screenshots/sam-altman/2025-02-12-091.png)
+
+</details>
+
 #### An OpenAI model could rank first in the world in competitive programming by the end of 2025
 "I think our internal benchmark is now around 50 and maybe we'll hit number one by the end of this year..."  
 https://www.youtube.com/watch?v=8LmfkUb2uIY&t=1210s  
 ISO date: 2025-02-03
+
+<details>
+<summary>View transcript screenshot</summary>
+
+![Highlighted transcript for Sam Altman, 2025-02-03](screenshots/sam-altman/2025-02-03-092.png)
+
+[Transcript](https://www.usetranscribe.io/yt/8LmfkUb2uIY/ai-innovation-utokyo)
+
+</details>
 
 ### 2024
 
@@ -561,12 +1209,26 @@ ISO date: 2025-02-03
 https://lexfridman.com/sam-altman-2-transcript/  
 ISO date: 2024-03-18
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Sam Altman, 2024-03-18](screenshots/sam-altman/2024-03-18-093.png)
+
+</details>
+
 ### 2023
 
 #### OpenAI will launch the GPT Store in November 2023
 "And later this month, we're going to launch the GPT store."  
 https://thinkersarchive.com/sam-altman/ai-agents-openai-dev-day-2023/  
 ISO date: 2023-11-06
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Sam Altman, 2023-11-06](screenshots/sam-altman/2023-11-06-094.png)
+
+</details>
 
 ## Dario Amodei
 
@@ -577,10 +1239,24 @@ ISO date: 2023-11-06
 https://www.dwarkesh.com/p/dario-amodei-2  
 ISO date: 2026-02-13
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Dario Amodei, 2026-02-13](screenshots/dario-amodei/2026-02-13-095.png)
+
+</details>
+
 #### AI could do most or all of a software engineer's job within 6 to 12 months
 "...we might be 6 to 12 months away from when the model is doing most, maybe all of what SWEs do end-to-end."  
 https://www.windowscentral.com/artificial-intelligence/engineers-dont-write-code-anymore-anthropic-ceo-says-ai-is-about-to-eat-the-entire-profession  
 ISO date: 2026-01-20
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Dario Amodei, 2026-01-20](screenshots/dario-amodei/2026-01-20-096.png)
+
+</details>
 
 ### 2025
 
@@ -589,20 +1265,52 @@ ISO date: 2026-01-20
 https://podcasts.apple.com/us/podcast/anthropic-chief-executive-has-a-i-bubble-concerns/id1718472373?i=1000739746743  
 ISO date: 2025-12-04
 
+<details>
+<summary>View transcript screenshot</summary>
+
+![Highlighted transcript for Dario Amodei, 2025-12-04](screenshots/dario-amodei/2025-12-04-097.png)
+
+[Transcript](https://singjupost.com/transcript-andrew-ross-sorkin-interviews-dario-amodei-at-dealbook-summit-2025/)
+
+</details>
+
 #### AI could eliminate half of entry-level white-collar jobs and raise US unemployment to 10-20% in one to five years
 "Cancer is cured, the economy grows at 10% a year, the budget is balanced - and 20% of people don't have jobs."  
 https://www.axios.com/2025/05/28/ai-jobs-white-collar-unemployment-anthropic  
 ISO date: 2025-05-28
+
+<details>
+<summary>View source text in reader mode</summary>
+
+![Extract from the source for Dario Amodei, 2025-05-28](screenshots/dario-amodei/2025-05-28-098.png)
+
+</details>
 
 #### AI could write almost all code by March 2026
 "And then in twelve months, we may be in a world where AI is writing essentially all of the code."  
 https://www.cfr.org/event/ceo-speaker-series-dario-amodei-anthropic  
 ISO date: 2025-03-10
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Dario Amodei, 2025-03-10](screenshots/dario-amodei/2025-03-10-099.png)
+
+</details>
+
 #### An AI coworker that can code, draft documents and message colleagues could arrive by mid-2025
 "I'm not promising [...] A very strong version of these capabilities will come this year [...] it may be in the first half of this year."  
 https://www.youtube.com/watch?v=snkOMOjiVOk  
 ISO date: 2025-01-21
+
+<details>
+<summary>View transcript screenshot</summary>
+
+![Highlighted transcript for Dario Amodei, 2025-01-21](screenshots/dario-amodei/2025-01-21-100.png)
+
+[Transcript](https://pickscribe.com/v/snkOMOjiVOk)
+
+</details>
 
 ### 2024
 
@@ -611,10 +1319,24 @@ ISO date: 2025-01-21
 https://lexfridman.com/dario-amodei-transcript/  
 ISO date: 2024-11-11
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Dario Amodei, 2024-11-11](screenshots/dario-amodei/2024-11-11-101.png)
+
+</details>
+
 #### AI will probably solve 90% of SWE-bench problems within a year
 "And I think in another year we'll probably be at 90%."  
 https://lexfridman.com/dario-amodei-transcript/  
 ISO date: 2024-11-11
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Dario Amodei, 2024-11-11](screenshots/dario-amodei/2024-11-11-102.png)
+
+</details>
 
 ## Demis Hassabis
 
@@ -625,10 +1347,24 @@ ISO date: 2024-11-11
 https://www.cbsnews.com/news/artificial-intelligence-google-deepmind-ceo-demis-hassabis-60-minutes-transcript/  
 ISO date: 2025-04-20
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Demis Hassabis, 2025-04-20](screenshots/demis-hassabis/2025-04-20-103.png)
+
+</details>
+
 #### Isomorphic Labs hopes to start clinical trials of AI-designed drugs by the end of 2025
 "We'll hopefully have some AI-designed drugs in the clinic by the end of the year. That's the plan."  
 https://qz.com/google-ai-designed-drugs-deepmind-isomorphic-insilico-1851745806  
 ISO date: 2025-01-21
+
+<details>
+<summary>View source text in reader mode</summary>
+
+![Extract from the source for Demis Hassabis, 2025-01-21](screenshots/demis-hassabis/2025-01-21-104.png)
+
+</details>
 
 ### 2024
 
@@ -637,15 +1373,36 @@ ISO date: 2025-01-21
 https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-ai-update-december-2024/  
 ISO date: 2024-12-11
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Demis Hassabis, 2024-12-11](screenshots/demis-hassabis/2024-12-11-105.png)
+
+</details>
+
 #### Gemini will get some of Project Astra's features in 2024
 "And some of these capabilities are coming to Google products, like the Gemini app and web experience, later this year."  
 https://blog.google/innovation-and-ai/products/google-gemini-update-flash-ai-assistant-io-2024/  
 ISO date: 2024-05-14
 
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Demis Hassabis, 2024-05-14](screenshots/demis-hassabis/2024-05-14-106.png)
+
+</details>
+
 #### Isomorphic Labs expects to start clinical trials of AI-designed drugs within two years
 "And I expect in the next couple of years, we'll have AI-designed drugs in the clinic, in clinical testing..."  
 https://www.voanews.com/a/could-ai-make-a-disease-free-world-/7516160.html  
 ISO date: 2024-03-06
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Demis Hassabis, 2024-03-06](screenshots/demis-hassabis/2024-03-06-107.png)
+
+</details>
 
 ## u/meltbox (r/BetterOffline)
 
@@ -656,6 +1413,13 @@ ISO date: 2024-03-06
 https://www.reddit.com/r/BetterOffline/comments/1qqlmhk/comment/o2jueyl/  
 ISO date: 2026-01-30
 
+<details>
+<summary>View Reddit text extract</summary>
+
+![Extract from r/BetterOffline for u/meltbox, 2026-01-30](screenshots/better-offline/2026-01-30-meltbox.png)
+
+</details>
+
 ## u/RussianHacker1011101 (r/BetterOffline)
 
 ### 2026
@@ -664,6 +1428,13 @@ ISO date: 2026-01-30
 "...LLMs should not write code and probably will never be able to write much code beyond an isolated function."  
 https://www.reddit.com/r/BetterOffline/comments/1vnfpz1/readonly_mode/  
 ISO date: 2026-08-13
+
+<details>
+<summary>View Reddit text extract</summary>
+
+![Extract from r/BetterOffline for u/RussianHacker1011101, 2026-08-13](screenshots/better-offline/2026-08-13-russianhacker1011101.png)
+
+</details>
 
 ## u/s1lenceisgold (r/BetterOffline)
 
@@ -674,6 +1445,13 @@ ISO date: 2026-08-13
 https://www.reddit.com/r/BetterOffline/comments/1w3di67/comment/p6z9yhd/  
 ISO date: 2026-08-31
 
+<details>
+<summary>View Reddit text extract</summary>
+
+![Extract from r/BetterOffline for u/s1lenceisgold, 2026-08-31](screenshots/better-offline/2026-08-31-s1lenceisgold.png)
+
+</details>
+
 ## u/WritingisWaiting (r/BetterOffline)
 
 ### 2026
@@ -682,6 +1460,13 @@ ISO date: 2026-08-31
 "It's unlikely Anthropic has another model waiting to go in the next two months and are really on their back foot in terms of marketing."  
 https://www.reddit.com/r/BetterOffline/comments/1w80fa5/anthropic_ipo_launch_shifts_toward_midoctober/  
 ISO date: 2026-09-05
+
+<details>
+<summary>View Reddit text extract</summary>
+
+![Extract from r/BetterOffline for u/WritingisWaiting, 2026-09-05](screenshots/better-offline/2026-09-05-writingiswaiting.png)
+
+</details>
 
 ## u/ksjdragon (r/BetterOffline)
 
@@ -692,6 +1477,13 @@ ISO date: 2026-09-05
 https://www.reddit.com/r/BetterOffline/comments/1wk5e52/anthropic_shifts_planned_ipo_to_november/  
 ISO date: 2026-09-18
 
+<details>
+<summary>View Reddit text extract</summary>
+
+![Extract from r/BetterOffline for u/ksjdragon, 2026-09-18](screenshots/better-offline/2026-09-18-ksjdragon.png)
+
+</details>
+
 ## u/DiceKnight (r/BetterOffline)
 
 ### 2026
@@ -700,6 +1492,13 @@ ISO date: 2026-09-18
 "If they fail to IPO by November 12th [...] that process would almost certainty push them into a Q1 2027 IPO at the earliest."  
 https://www.reddit.com/r/BetterOffline/comments/1wk5e52/comment/paojj4f/  
 ISO date: 2026-09-19
+
+<details>
+<summary>View Reddit text extract</summary>
+
+![Extract from r/BetterOffline for u/DiceKnight, 2026-09-19](screenshots/better-offline/2026-09-19-diceknight.png)
+
+</details>
 
 ## u/nnomae (r/BetterOffline)
 
@@ -710,6 +1509,13 @@ ISO date: 2026-09-19
 https://www.reddit.com/r/BetterOffline/comments/1wtj8gi/comment/pcwrprv/  
 ISO date: 2026-09-30
 
+<details>
+<summary>View Reddit text extract</summary>
+
+![Extract from r/BetterOffline for u/nnomae, 2026-09-30](screenshots/better-offline/2026-09-30-nnomae.png)
+
+</details>
+
 ## u/Key-Vanilla4106 (r/BetterOffline)
 
 ### 2026
@@ -718,6 +1524,13 @@ ISO date: 2026-09-30
 "I think they will need to pull their IPO"  
 https://www.reddit.com/r/BetterOffline/comments/1x6yk3i/comment/pgzlbp5/  
 ISO date: 2026-10-15
+
+<details>
+<summary>View Reddit text extract</summary>
+
+![Extract from r/BetterOffline for u/Key-Vanilla4106, 2026-10-15](screenshots/better-offline/2026-10-15-key-vanilla4106.png)
+
+</details>
 
 ## u/TurboFucker69 (r/BetterOffline)
 
@@ -728,6 +1541,13 @@ ISO date: 2026-10-15
 https://www.reddit.com/r/BetterOffline/comments/1xfjtu7/analysis_of_anthropics_revenue_growth_it_aint/  
 ISO date: 2026-10-26
 
+<details>
+<summary>View Reddit text extract</summary>
+
+![Extract from r/BetterOffline for u/TurboFucker69, 2026-10-26](screenshots/better-offline/2026-10-26-turbofucker69.png)
+
+</details>
+
 ## u/Much-Might-256 (r/BetterOffline)
 
 ### 2026
@@ -737,3 +1557,9 @@ ISO date: 2026-10-26
 https://www.reddit.com/r/BetterOffline/comments/1y14dhu/comment/19sxnq80xm2oz/  
 ISO date: 2026-11-20
 
+<details>
+<summary>View Reddit text extract</summary>
+
+![Extract from r/BetterOffline for u/Much-Might-256, 2026-11-20](screenshots/better-offline/2026-11-20-much-might-256.png)
+
+</details>
