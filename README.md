@@ -5,7 +5,7 @@ Archive of predictions related to AI progress
 ### 2026
 ### 2025
 ### 2024
-#### The voice assistant will never work as reliably as the demo
+#### The OpenAI voice assistant will never work as reliably as the demo
 "And of course I daresay the demo was just a demo, one that will never work robustly as advertised, but that too is a story for another day."
 https://garymarcus.substack.com/p/the-openai-board-was-right
 
