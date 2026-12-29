@@ -3,9 +3,12 @@ Archive of predictions related to AI progress
 
 ## Preface
 I used to be an AI skeptic, because I saw the many hallucinations of early ChatGPT models.
+
 I'm not really a skeptic anymore, because I saw how powerful LLMs became on verifiable topics like math, game playing and software development.
 
+
 But I think predicting AI progress is generally hard.
+
 I want this repository to serve as a prediction archive; it is supposed to show that predicting AI progress is hard.
 
 ## Gary Marcus
