@@ -646,3 +646,94 @@ ISO date: 2024-05-14
 "And I expect in the next couple of years, we'll have AI-designed drugs in the clinic, in clinical testing..."  
 https://www.voanews.com/a/could-ai-make-a-disease-free-world-/7516160.html  
 ISO date: 2024-03-06
+
+## u/meltbox (r/BetterOffline)
+
+### 2026
+
+#### If OpenAI raises 100 billion USD, its next funding round will be at a lower valuation
+"But at least next round will definitely be a down raise if this succeeds."  
+https://www.reddit.com/r/BetterOffline/comments/1qqlmhk/comment/o2jueyl/  
+ISO date: 2026-01-30
+
+## u/RussianHacker1011101 (r/BetterOffline)
+
+### 2026
+
+#### LLMs probably won't ever write much code beyond a single function
+"...LLMs should not write code and probably will never be able to write much code beyond an isolated function."  
+https://www.reddit.com/r/BetterOffline/comments/1vnfpz1/readonly_mode/  
+ISO date: 2026-08-13
+
+## u/s1lenceisgold (r/BetterOffline)
+
+### 2026
+
+#### Anthropic will probably multiply one day's revenue by 365 in its IPO filing
+"I'm almost certain Anthropic will do this in their final IPO documents"  
+https://www.reddit.com/r/BetterOffline/comments/1w3di67/comment/p6z9yhd/  
+ISO date: 2026-08-31
+
+## u/WritingisWaiting (r/BetterOffline)
+
+### 2026
+
+#### Anthropic is unlikely to release another model in the next two months
+"It's unlikely Anthropic has another model waiting to go in the next two months and are really on their back foot in terms of marketing."  
+https://www.reddit.com/r/BetterOffline/comments/1w80fa5/anthropic_ipo_launch_shifts_toward_midoctober/  
+ISO date: 2026-09-05
+
+## u/ksjdragon (r/BetterOffline)
+
+### 2026
+
+#### Anthropic will postpone its November IPO until December
+"And when November comes we will see it pushed to December."  
+https://www.reddit.com/r/BetterOffline/comments/1wk5e52/anthropic_shifts_planned_ipo_to_november/  
+ISO date: 2026-09-18
+
+## u/DiceKnight (r/BetterOffline)
+
+### 2026
+
+#### If Anthropic misses November 12, its IPO will almost certainly have to wait until 2027
+"If they fail to IPO by November 12th [...] that process would almost certainty push them into a Q1 2027 IPO at the earliest."  
+https://www.reddit.com/r/BetterOffline/comments/1wk5e52/comment/paojj4f/  
+ISO date: 2026-09-19
+
+## u/nnomae (r/BetterOffline)
+
+### 2026
+
+#### SoftBank will be the only investor in OpenAI's new funding round
+"My prediction here is that nobody other than SoftBank buys in."  
+https://www.reddit.com/r/BetterOffline/comments/1wtj8gi/comment/pcwrprv/  
+ISO date: 2026-09-30
+
+## u/Key-Vanilla4106 (r/BetterOffline)
+
+### 2026
+
+#### Anthropic will have to withdraw its IPO
+"I think they will need to pull their IPO"  
+https://www.reddit.com/r/BetterOffline/comments/1x6yk3i/comment/pgzlbp5/  
+ISO date: 2026-10-15
+
+## u/TurboFucker69 (r/BetterOffline)
+
+### 2026
+
+#### Anthropic's annualized revenue will probably peak at 70 to 80 billion USD in Q4 2026
+"Statistical analysis shows Anthropic's revenue probably tops out at 70 billion USD - 80 billion USD per year in Q4 2026."  
+https://www.reddit.com/r/BetterOffline/comments/1xfjtu7/analysis_of_anthropics_revenue_growth_it_aint/  
+ISO date: 2026-10-26
+
+## u/Much-Might-256 (r/BetterOffline)
+
+### 2026
+
+#### Anthropic shares will stay at or above 83 USD for the first 30 days
+"I think they are not allowing it to go below 83 USD for the first 30 days."  
+https://www.reddit.com/r/BetterOffline/comments/1y14dhu/comment/19sxnq80xm2oz/  
+ISO date: 2026-11-20
+
