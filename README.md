@@ -6,7 +6,6 @@ I used to be an AI skeptic, because I saw the many hallucinations of early ChatG
 
 I'm not really a skeptic anymore, because I saw how powerful LLMs became on verifiable topics like math, game playing and software development.
 
-
 But I think predicting AI progress is generally hard.
 
 I want this repository to serve as a prediction archive; it is supposed to show that predicting AI progress is hard.
@@ -25,7 +24,7 @@ ISO date: 2025-12-20
 https://garymarcus.substack.com/p/25-ai-predictions-for-2025-from-marcus  
 ISO date: 2025-01-01
 
-#### Usage of the OpenAI o3 model wil be limited
+#### Usage of the OpenAI o3 model will be limited
 "Few companies (and even fewer consumers) will adopt o3 at wide scale..."  
 https://garymarcus.substack.com/p/25-ai-predictions-for-2025-from-marcus  
 ISO date: 2025-01-01
@@ -48,7 +47,7 @@ https://www.techpolicy.press/gary-marcus-wants-to-tame-silicon-valley/
 ISO date: 2024-09-22
 
 #### The generative AI bubble will probably burst by the end of 2024
-"... the collapse of the generative AI bubble – in a financial sense – appears imminent, likely before the end of the calendar year."  
+"... the collapse of the generative AI bubble - in a financial sense - appears imminent, likely before the end of the calendar year."  
 https://garymarcus.substack.com/p/why-the-collapse-of-the-generative  
 ISO date: 2024-08-03
 
@@ -93,7 +92,7 @@ ISO date: 2025-08-25
 https://www.wheresyoured.at/ai-is-a-money-trap/  
 ISO date: 2025-08-06
 
-#### Cursor is unlikely to survive 
+#### Cursor is unlikely to survive
 "I am not trying to be dramatic, but it's pretty easy to come to the conclusion that Cursor is going to die."  
 https://bsky.app/profile/edzitron.com/post/3lsw4vatg3k2b  
 ISO date: 2025-07-01
@@ -205,3 +204,445 @@ ISO date: 2024-03-18
 https://www.wheresyoured.at/sam-altman-fried/  
 ISO date: 2024-02-19
 
+## Grady Booch
+
+### 2026
+
+#### AI tools will change software development as much as compilers did
+"...the rise of AI tools will have as much impact upon software as did the rise of compilers."  
+https://www.infoq.com/podcasts/craft-software-architecture/  
+ISO date: 2026-02-11
+
+#### Some fields will always be too specialized to justify training a language model
+"...there will always be on the edge these kinds of things, which is economically not viable to train any of the large language models on..."  
+https://www.infoq.com/podcasts/craft-software-architecture/  
+ISO date: 2026-02-11
+
+#### AI won't be able to do a software engineer's entire job by January 2027
+"I think he's profoundly wrong [...] Is it going to eliminate software engineering? No."  
+https://www.usetranscribe.io/yt/OfMAtaocvJw/third-golden-age-software  
+ISO date: 2026-02-04
+
+#### A new generation of hobbyists will use AI to build software for themselves
+"...automate things you could not have afforded to do today. [...] Great ideas will come from it."  
+https://www.usetranscribe.io/yt/OfMAtaocvJw/third-golden-age-software  
+ISO date: 2026-02-04
+
+### 2023
+
+#### You, your children and your grandchildren won't live to see AGI
+"AGI will not happen in your lifetime. Or in the lifetime of your children. Or in the lifetime of your children's children."  
+https://garymarcus.substack.com/p/agi-will-not-happen-in-your-lifetime  
+ISO date: 2023-01-17
+
+## Yann LeCun
+
+### 2025
+
+#### Today's large language models will be obsolete by 2030
+"Existing large language models (LLMs) will become obsolete within five years..."  
+https://view.asiae.co.kr/en/article/2025102711524920018  
+ISO date: 2025-10-27
+
+### 2024
+
+#### Large language models alone won't lead to AGI
+"...you can manipulate language and not be smart..."  
+https://techcrunch.com/2024/10/12/metas-yann-lecun-says-worries-about-a-i-s-existential-threat-are-complete-b-s/  
+ISO date: 2024-10-12
+
+#### In a few years, many AI systems will plan their answers before putting them into words
+"I think there's going to be a lot of systems over the next few years that are going to have this capability..."  
+https://lexfridman.com/?p=5821  
+ISO date: 2024-03-07
+
+### 2023
+
+#### Open source AI models will soon be unbeatable
+"Open source AI models will soon become unbeatable. Period."  
+https://manifold.markets/EliezerYudkowsky/is-lecun-right-that-opensource-ai-w  
+ISO date: 2023-10-14
+
+## Geoffrey Hinton
+
+### 2025
+
+#### In 2026, AI will be able to replace workers in many jobs outside call centers
+"It's already able to replace jobs in call centers, but it's going to be able to replace many other jobs."  
+https://www.businessinsider.com/godfather-of-ai-geoffrey-hinton-2026-job-losses-2025-12  
+ISO date: 2025-12-28
+
+#### Within a few years, AI will be able to handle software projects that take months
+"In a few years' time, it'll be able to do software engineering projects that are months long..."  
+https://www.businessinsider.com/godfather-of-ai-geoffrey-hinton-2026-job-losses-2025-12  
+ISO date: 2025-12-28
+
+#### Legal assistants and paralegals won't be needed much longer
+"Someone like a legal assistant or paralegal - they're not going to be needed for very long."  
+https://www.legalcheek.com/2025/06/godfather-of-ai-thinks-tech-wont-hurt-plumbers-but-could-spell-trouble-for-paralegals/  
+ISO date: 2025-06-16
+
+### 2024
+
+#### AI will be much better than clinicians at reading medical images in another five to ten years
+"It's going to be much better at interpreting medical images [...] It's going to take another five to ten years."  
+https://aiforgood.itu.int/geoffrey-hinton-at-ai-for-good-summit-balancing-ais-transformative-potential-with-ethical-concerns/  
+ISO date: 2024-05-30
+
+### 2023
+
+#### The US won't pass a law requiring labels on fake images and videos
+"...the legislation will not happen in the U.S."  
+https://asianews.network/geoffrey-hinton-godfather-of-ai-warns-of-combat-robots-and-tailored-fake-news/  
+ISO date: 2023-12-08
+
+#### AI labs won't pause work on systems more powerful than GPT-4 for six months
+"I thought it was completely unrealistic. [...] There's no way that's going to be stopped."  
+https://www.pbs.org/video/godfather-of-ai-warns-of-the-existential-threat-of-ai-lj1i1c/  
+ISO date: 2023-05-09
+
+## Timnit Gebru
+
+### 2026
+
+#### The US government will bail out major AI companies if the bubble bursts
+"...if the A.I. bubble bursts, then they're going to be bailed out by the government."  
+https://cnn-transcripts.vercel.app/transcripts/amanpour/2026-12-01/segment-01  
+ISO date: 2026-12-01
+
+#### AI companies won't pause development while competing with China
+"They're not going to pause."  
+https://www.thenerdreich.com/the-real-danger-of-ai-w-timnit-gebru/  
+ISO date: 2026-11-05
+
+#### AI companies will resist disclosing where their training data comes from
+"I'm gonna tell you that they will fight tooth and nail to do the simple thing of documenting data."  
+https://www.wired.com/story/the-big-interview-podcast-timnit-gebru/  
+ISO date: 2026-09-29
+
+### 2023
+
+#### Many organizations would drop AI tools if they had to pay data workers fairly
+"In terms of these tools, if they have to be ethical, many of these organizations will decide it's not worth it..."  
+https://stanforddaily.com/2023/02/15/utopia-for-whom-timnit-gebru-on-the-dangers-of-artificial-general-intelligence/  
+ISO date: 2023-02-15
+
+## Emily Bender
+
+### 2025
+
+#### AI-generated text could make reliable sources harder to find and trust
+"...the harder it is to find trustworthy information sources, and also the harder it is to trust them once we've found them."  
+https://share.transistor.fm/s/c7c2c731  
+ISO date: 2025-08-12
+
+#### Bender had expected the US government to promote automation as a way to make public services fairer
+"I was expecting the most likely thing to be we're going to sell you this automation as more objective, fairer..."  
+https://www.techpolicy.press/taking-on-the-ai-con/  
+ISO date: 2025-06-01
+
+#### AI will make people's jobs worse, says Bender's coauthor Alex Hanna
+"AI is not going to take your job but it will make your job shittier."  
+https://www.techpolicy.press/taking-on-the-ai-con/  
+ISO date: 2025-06-01
+
+### 2023
+
+#### Chatbots will keep making up information
+"This isn't fixable [...] It's inherent in the mismatch between the technology and the proposed use cases."  
+https://fortune.com/2023/08/01/can-ai-chatgpt-hallucinations-be-fixed-experts-doubt-altman-openai/  
+ISO date: 2023-08-01
+
+## Paris Marx
+
+### 2024
+
+#### Humanoid robots that can do almost anything around the house are years away, if they ever arrive
+"...a vision that won't arrive for many years, if it's ever realized at all."  
+https://disconnect.blog/roundup-elon-musks-dream-of-robot-slaves-isnt-coming-soon/  
+ISO date: 2024-10-13
+
+#### Musk is likely to miss his robotaxi target again
+"Back in 2019, Musk announced a million robotaxis would be on the road in 2020. They never arrived then, and likely won't this time either."  
+https://disconnect.blog/elon-musks-cybercab-recycles-a-decade-broken-promises/  
+ISO date: 2024-10-11
+
+#### A correction in tech stocks is inevitable, but its timing and size are uncertain
+"The question isn't whether there will be a market correction, but when it will happen..."  
+https://disconnect.blog/what-comes-after-the-ai-crash/  
+ISO date: 2024-08-16
+
+#### Cloud providers will probably scale back their data center plans after the AI crash
+"...major cloud providers will likely rein in their expansion plans [...] they won't cancel them completely."  
+https://disconnect.blog/what-comes-after-the-ai-crash/  
+ISO date: 2024-08-16
+
+### 2023
+
+#### Widespread use of generative AI will require many more data centers worldwide
+"But adopting generative AI will require a lot more of those data centers to be built around the world."  
+https://disconnect.blog/the-chatgpt-revolution-is-another/  
+ISO date: 2023-07-27
+
+## Brian Merchant
+
+### 2024
+
+#### The commercial boom in generative AI has peaked
+"Generative AI, as a commercial tech phenomenon, has reached its apex."  
+https://www.bloodinthemachine.com/p/the-great-degeneration-is-this-the  
+ISO date: 2024-08-06
+
+#### AI partnerships will end or focus on a few niche applications
+"AI partnerships shall fall away..."  
+https://www.bloodinthemachine.com/p/the-great-degeneration-is-this-the  
+ISO date: 2024-08-06
+
+#### Google, Microsoft and Meta will probably keep spending billions on AI for another year or two
+"...my guess is that will last another year or two as well..."  
+https://www.bloodinthemachine.com/p/the-great-degeneration-is-this-the  
+ISO date: 2024-08-06
+
+#### Most AI startups valued below 1 billion USD will disappear unless they're too big to fail
+"Most of the AI startups that did not attain unicorn/too-big-to-fail status will evaporate into the wind."  
+https://www.bloodinthemachine.com/p/the-great-degeneration-is-this-the  
+ISO date: 2024-08-06
+
+## Cory Doctorow
+
+### 2025
+
+#### AI companies will shut down unprofitable foundation models when the bubble bursts
+"...when the bubble bursts, the money-hemorrhaging "foundation models" will be shut off..."  
+https://pluralistic.net/2025/09/27/econopocalypse/  
+ISO date: 2025-09-27
+
+#### When the AI bubble bursts, many planned data centers will never open and many existing ones will close
+"Many planned data-centers will never be opened. Many existing data-centers will be shuttered."  
+https://pluralistic.net/2025/09/11/vulgar-thatcherism/  
+ISO date: 2025-09-11
+
+#### GPUs will be cheap when the AI bubble bursts
+"...there will be stellar bargains on GPUs..."  
+https://pluralistic.net/2025/09/11/vulgar-thatcherism/  
+ISO date: 2025-09-11
+
+#### Phones and computers will come with tools to transcribe audio and remove people from photos
+"Your computer or phone will be able to transcribe audio and do cool image-editing stuff [...] as a standard feature."  
+https://pluralistic.net/2025/09/11/vulgar-thatcherism/  
+ISO date: 2025-09-11
+
+### 2023
+
+#### Costly AI applications with little room for error are unlikely to survive in the long run
+"The odds are stacked against the long-term survival of high-value, risk-intolerant AI applications."  
+https://pluralistic.net/2023/12/19/bubblenomics/  
+ISO date: 2023-12-19
+
+## Melanie Mitchell
+
+### 2024
+
+#### Scams and disinformation using deepfakes and cloned voices will get worse
+"And I think it's just gonna get worse."  
+https://santafe.edu/culture/podcasts/episode-6-ais-changing-seasons?tab=transcript  
+ISO date: 2024-12-04
+
+#### People may redefine AGI until they can claim to have achieved it
+"...AGI is one of those things that might get defined into existence..."  
+https://santafe.edu/culture/podcasts/episode-6-ais-changing-seasons?tab=transcript  
+ISO date: 2024-12-04
+
+#### AI is unlikely to take over from artists anytime soon
+"I don't think that art will be taken over by AI [...] any time soon..."  
+https://santafe.edu/culture/podcasts/episode-6-ais-changing-seasons?tab=transcript  
+ISO date: 2024-12-04
+
+#### Over the next decade, researchers may find ways to train AI with less data and energy
+"...reduce this ridiculous dependence on so much data, so much energy..."  
+https://santafe.edu/culture/podcasts/episode-6-ais-changing-seasons?tab=transcript  
+ISO date: 2024-12-04
+
+## Adam Conover
+
+### 2023
+
+#### By September 2024, people will be tired of AI-generated content
+"...people are going to be so sick of all AI-generated content."  
+https://www.fastmail.com/digitalcitizen/the-future-of-ai-with-wga-strike-leader-adam-conover/  
+ISO date: 2023-09-13
+
+#### Using a large language model for any critical task is unrealistic
+"The idea that you're going to use a large language model for anything mission critical, for any purpose, is a fantasy."  
+https://www.fastmail.com/digitalcitizen/the-future-of-ai-with-wga-strike-leader-adam-conover/  
+ISO date: 2023-09-13
+
+#### The public will reject widespread automation of screenwriting
+"...reject this being done on a wider scale."  
+https://www.fastmail.com/digitalcitizen/the-future-of-ai-with-wga-strike-leader-adam-conover/  
+ISO date: 2023-09-13
+
+#### AI is unlikely to take over writing movies
+"I'm not actually worried about AI writing movies."  
+https://www.fastmail.com/digitalcitizen/the-future-of-ai-with-wga-strike-leader-adam-conover/  
+ISO date: 2023-09-13
+
+## Terence Tao
+
+### 2026
+
+#### Some mathematicians may specialize in simplifying long AI-generated proofs in Lean
+"I think in the future, there will be entire professions of mathematicians who might take a giant Lean-generated proof and do some ablation on it..."  
+https://www.dwarkesh.com/p/terence-tao  
+ISO date: 2026-03-20
+
+#### AI will make it easy to produce many versions of the same math paper
+"One thing that will change quite a bit in the near future is how we write papers."  
+https://www.dwarkesh.com/p/terence-tao  
+ISO date: 2026-03-20
+
+### 2024
+
+#### AI may be able to translate parts of a proof into code that a proof assistant can check
+"AI may be able to do some translation from human language to the programs."  
+https://www.theatlantic.com/technology/archive/2024/10/terence-tao-ai-interview/680153/  
+ISO date: 2024-10-04
+
+#### Research at the frontiers of mathematics will always need both people and AI
+"I think at the frontier, we will always need humans and AI. They have complementary strengths."  
+https://www.theatlantic.com/technology/archive/2024/10/terence-tao-ai-interview/680153/  
+ISO date: 2024-10-04
+
+### 2023
+
+#### By 2026, AI could be a reliable coauthor on math papers if used properly
+"I expect, say, 2026-level AI, when used properly, will be a trustworthy co-author in mathematical research, and in many other fields as well."  
+https://unlocked.microsoft.com/ai-anthology/terence-tao/  
+ISO date: 2023-06-12
+
+## Sam Altman
+
+### 2025
+
+#### ChatGPT will allow erotica for verified adults in December 2025
+"In December, as we roll out age-gating more fully [...] we will allow even more, like erotica for verified adults."  
+https://techcrunch.com/2025/10/14/sam-altman-says-chatgpt-will-soon-allow-erotica-for-adult-users/  
+ISO date: 2025-10-14
+
+#### OpenAI had planned to release its open-weight model the week of July 14, 2025
+"we planned to launch our open-weight model next week. we are delaying it..."  
+https://www.businessinsider.com/sam-altman-openai-delay-open-weight-model-run-safety-tests-2025-7  
+ISO date: 2025-07-12
+
+#### GPT-4.5 will be OpenAI's last model without chain-of-thought reasoning
+"...our last non-chain-of-thought model."  
+https://threadreaderapp.com/thread/1889755723078443244.html  
+ISO date: 2025-02-12
+
+#### Free ChatGPT users will get unlimited access to standard GPT-5, subject to abuse limits
+"The free tier of ChatGPT will get unlimited chat access to GPT-5 at the standard intelligence setting (!!), subject to abuse thresholds."  
+https://threadreaderapp.com/thread/1889755723078443244.html  
+ISO date: 2025-02-12
+
+#### OpenAI won't release o3 as a standalone model
+"We will no longer ship o3 as a standalone model."  
+https://www.theverge.com/news/611365/openai-gpt-4-5-roadmap-sam-altman-orion  
+ISO date: 2025-02-12
+
+#### An OpenAI model could rank first in the world in competitive programming by the end of 2025
+"I think our internal benchmark is now around 50 and maybe we'll hit number one by the end of this year..."  
+https://www.youtube.com/watch?v=8LmfkUb2uIY&t=1210s  
+ISO date: 2025-02-03
+
+### 2024
+
+#### The jump from GPT-4 to GPT-5 will be as big as the jump from GPT-3 to GPT-4
+"I expect that the delta between 5 and 4 will be the same as between 4 and 3..."  
+https://lexfridman.com/sam-altman-2-transcript/  
+ISO date: 2024-03-18
+
+### 2023
+
+#### OpenAI will launch the GPT Store in November 2023
+"And later this month, we're going to launch the GPT store."  
+https://thinkersarchive.com/sam-altman/ai-agents-openai-dev-day-2023/  
+ISO date: 2023-11-06
+
+## Dario Amodei
+
+### 2026
+
+#### AI could match a whole country of geniuses in 2026 or 2027
+"I said we'll get that in 2026, maybe 2027. [...] I wouldn't be surprised if I'm off by a year or two..."  
+https://www.dwarkesh.com/p/dario-amodei-2  
+ISO date: 2026-02-13
+
+#### AI could do most or all of a software engineer's job within 6 to 12 months
+"...we might be 6 to 12 months away from when the model is doing most, maybe all of what SWEs do end-to-end."  
+https://www.windowscentral.com/artificial-intelligence/engineers-dont-write-code-anymore-anthropic-ceo-says-ai-is-about-to-eat-the-entire-profession  
+ISO date: 2026-01-20
+
+### 2025
+
+#### Anthropic's annualized revenue could reach 20 billion USD or 50 billion USD by late 2026
+"I don't know if a year from now it's going to be 20 billion USD or it's going to be 50 billion USD..."  
+https://podcasts.apple.com/us/podcast/anthropic-chief-executive-has-a-i-bubble-concerns/id1718472373?i=1000739746743  
+ISO date: 2025-12-04
+
+#### AI could eliminate half of entry-level white-collar jobs and raise US unemployment to 10-20% in one to five years
+"Cancer is cured, the economy grows at 10% a year, the budget is balanced - and 20% of people don't have jobs."  
+https://www.axios.com/2025/05/28/ai-jobs-white-collar-unemployment-anthropic  
+ISO date: 2025-05-28
+
+#### AI could write almost all code by March 2026
+"And then in twelve months, we may be in a world where AI is writing essentially all of the code."  
+https://www.cfr.org/event/ceo-speaker-series-dario-amodei-anthropic  
+ISO date: 2025-03-10
+
+#### An AI coworker that can code, draft documents and message colleagues could arrive by mid-2025
+"I'm not promising [...] A very strong version of these capabilities will come this year [...] it may be in the first half of this year."  
+https://www.youtube.com/watch?v=snkOMOjiVOk  
+ISO date: 2025-01-21
+
+### 2024
+
+#### AI models should be able to use a computer reliably within a year
+"I would guess a year from now, the models can do this very, very reliably."  
+https://lexfridman.com/dario-amodei-transcript/  
+ISO date: 2024-11-11
+
+#### AI will probably solve 90% of SWE-bench problems within a year
+"And I think in another year we'll probably be at 90%."  
+https://lexfridman.com/dario-amodei-transcript/  
+ISO date: 2024-11-11
+
+## Demis Hassabis
+
+### 2025
+
+#### AI could help cure all diseases within a decade or so
+"I think that's within reach. Maybe within the next decade or so, I don't see why not."  
+https://www.cbsnews.com/news/artificial-intelligence-google-deepmind-ceo-demis-hassabis-60-minutes-transcript/  
+ISO date: 2025-04-20
+
+#### Isomorphic Labs hopes to start clinical trials of AI-designed drugs by the end of 2025
+"We'll hopefully have some AI-designed drugs in the clinic by the end of the year. That's the plan."  
+https://qz.com/google-ai-designed-drugs-deepmind-isomorphic-insilico-1851745806  
+ISO date: 2025-01-21
+
+### 2024
+
+#### Hassabis and Koray Kavukcuoglu expect a general release of Gemini 2.0 Flash in January 2025
+"General availability will follow in January, along with more model sizes."  
+https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-ai-update-december-2024/  
+ISO date: 2024-12-11
+
+#### Gemini will get some of Project Astra's features in 2024
+"And some of these capabilities are coming to Google products, like the Gemini app and web experience, later this year."  
+https://blog.google/innovation-and-ai/products/google-gemini-update-flash-ai-assistant-io-2024/  
+ISO date: 2024-05-14
+
+#### Isomorphic Labs expects to start clinical trials of AI-designed drugs within two years
+"And I expect in the next couple of years, we'll have AI-designed drugs in the clinic, in clinical testing..."  
+https://www.voanews.com/a/could-ai-make-a-disease-free-world-/7516160.html  
+ISO date: 2024-03-06
