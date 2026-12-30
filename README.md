@@ -1404,6 +1404,130 @@ ISO date: 2024-03-06
 
 </details>
 
+## Rodney Brooks
+
+### 2025
+
+#### Humanoid robots capable of doing even minimally useful work are still a long way off
+"I think we are a long way off from being able to for-real deploy humanoid robots which have even minimal performance to be useable..."  
+https://rodneybrooks.com/predictions-scorecard-2025-january-01/  
+ISO date: 2025-01-01
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Rodney Brooks, 2025-01-01](screenshots/rodney-brooks/2025-01-01-138.png)
+
+</details>
+
+### 2023
+
+#### There will be no viable robotics applications making meaningful use of GPT models through 2030
+"There will be no viable robotics applications that harness the serious power of GPTs in any meaningful way."  
+https://rodneybrooks.com/what-will-transformers-transform/  
+ISO date: 2023-03-23
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Rodney Brooks, 2023-03-23](screenshots/rodney-brooks/2023-03-23-139.png)
+
+</details>
+
+### 2021
+
+#### Driverless taxis with designated pickup and drop-off points in northern San Francisco are still a few years away
+"A taxi system there with somewhat designated pickup and drop-offs [...] We're still a few years away."  
+https://www.youtube.com/watch?v=nre0QT9LN6w&t=5415s  
+ISO date: 2021-09-03
+
+<details>
+<summary>View transcript screenshot</summary>
+
+![Highlighted transcript for Rodney Brooks, 2021-09-03](screenshots/rodney-brooks/2021-09-03-140.png)
+
+[Transcript](https://fight.fudgie.org/search/show/lf/episode/20210903_Fri_nre0QT9LN6w#line5387)
+
+</details>
+
+#### Transformers will have no significant or lasting impact
+"I don't believe that [...] transformers will have significant or sustained long term impact."  
+https://rodneybrooks.com/predictions-scorecard-2021-january-01/#comment-129424  
+ISO date: 2021-01-02
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Rodney Brooks, 2021-01-02](screenshots/rodney-brooks/2021-01-02-141.png)
+
+</details>
+
+#### GPT-3's unreliable output will prevent its use in any serious product
+"... random rants [...] will not let it be part of any serious product."  
+https://rodneybrooks.com/predictions-scorecard-2021-january-01/  
+ISO date: 2021-01-01
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Rodney Brooks, 2021-01-01](screenshots/rodney-brooks/2021-01-01-142.png)
+
+</details>
+
+### 2020
+
+#### Cities will have to be restructured before autonomous vehicles can operate in them
+"We will restructure our cities before they arrive and it won't be anything like plunk an AV down to act like an existing driverful car."  
+https://rodneybrooks.com/predictions-scorecard-2020-january-01/#comment-43620  
+ISO date: 2020-01-13
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Rodney Brooks, 2020-01-13](screenshots/rodney-brooks/2020-01-13-143.png)
+
+</details>
+
+### 2018
+
+#### Robots developed over the next 20 years to physically assist elderly people at home will not have human-like bodies
+"I do not expect that [...] elder care robots [...] will themselves have anything like a human form."  
+https://rodneybrooks.com/my-dated-predictions/#comment-4423  
+ISO date: 2018-01-03
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Rodney Brooks, 2018-01-03](screenshots/rodney-brooks/2018-01-03-144.png)
+
+</details>
+
+#### Venture capitalists will realize no earlier than 2021 that adding deep learning to a product is insufficient to make a profitable investment
+"... something more than "X + Deep Learning"."  
+https://rodneybrooks.com/my-dated-predictions/  
+ISO date: 2018-01-01
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Rodney Brooks, 2018-01-01](screenshots/rodney-brooks/2018-01-01-145.png)
+
+</details>
+
+### 2017
+
+#### Autonomous trucks will require a human supervisor on board once they leave the highway
+"But once off the highway we'll demand individual humans in each truck to supervise the off highway driving."  
+https://rodneybrooks.com/unexpected-consequences-of-self-driving-cars/  
+ISO date: 2017-01-12
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Rodney Brooks, 2017-01-12](screenshots/rodney-brooks/2017-01-12-146.png)
+
+</details>
+
 ## u/meltbox (r/BetterOffline)
 
 ### 2026
