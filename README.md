@@ -2166,6 +2166,114 @@ ISO date: 1979-04-01
 
 </details>
 
+## Alan Turing
+
+### 1952
+
+#### It will take at least 100 years for a machine to stand a chance of fooling a jury under unrestricted questioning
+"Oh yes, at least 100 years, I should say."  
+https://turingarchive.kings.cam.ac.uk/publications-lectures-and-talks-amtb/amt-b-6  
+ISO date: 1952-01-14
+
+<details>
+<summary>View source text in reader mode</summary>
+
+![Highlighted transcript for Alan Turing, 1952-01-14](screenshots/alan-turing/1952-01-14-193.png)
+
+</details>
+
+### 1951
+
+#### Turing hopes and expects that little effort will go into making machines look like humans
+"...no great efforts will be put into making machines with the most distinctively human, but non-intellectual characteristics such as the shape of the human body."  
+https://aperiodical.com/wp-content/uploads/2018/01/Turing-Can-Computers-Think.pdf#page=4  
+ISO date: 1951-05-15
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Alan Turing, 1951-05-15](screenshots/alan-turing/1951-05-15-194.png)
+
+</details>
+
+### 1950
+
+#### Around the year 2000, the average interrogator will have at most a 70% chance of identifying the machine after five minutes
+"...not have more than 70 per cent chance..."  
+https://s3data.computerhistory.org/chess/computing-machinery-and-intelligence.turing-alan.mind-59.1950.062303001.pdf#page=8  
+ISO date: 1950-10-01
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Alan Turing, 1950-10-01](screenshots/alan-turing/1950-10-01-195.png)
+
+</details>
+
+#### By the end of the century, people will be able to speak of machines thinking without expecting disagreement
+"...machines thinking without expecting to be contradicted."  
+https://s3data.computerhistory.org/chess/computing-machinery-and-intelligence.turing-alan.mind-59.1950.062303001.pdf#page=8  
+ISO date: 1950-10-01
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Alan Turing, 1950-10-01](screenshots/alan-turing/1950-10-01-196.png)
+
+</details>
+
+#### Computers probably won’t need to run any faster than they do in 1950 to play the imitation game successfully
+"...probably not necessary to increase the speed of operations..."  
+https://s3data.computerhistory.org/chess/computing-machinery-and-intelligence.turing-alan.mind-59.1950.062303001.pdf#page=17  
+ISO date: 1950-10-01
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Alan Turing, 1950-10-01](screenshots/alan-turing/1950-10-01-197.png)
+
+</details>
+
+### 1949
+
+#### Machines could eventually compete with humans on equal terms in any intellectual field
+"...any one of the fields normally covered by the human intellect, and eventually compete on equal terms."  
+https://www.computerhistory.org/timeline/1949/  
+ISO date: 1949-06-11
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Alan Turing, 1949-06-11](screenshots/alan-turing/1949-06-11-198.png)
+
+</details>
+
+### 1947
+
+#### The Automatic Computing Engine will take over operators’ tasks and could replace programmers who do repetitive work
+"The servants will be replaced by mechanical and electrical limbs [...] The masters are liable to get replaced..."  
+https://www.vordenker.de/downloads/turing-vorlesung.pdf#page=12  
+ISO date: 1947-02-20
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Alan Turing, 1947-02-20](screenshots/alan-turing/1947-02-20-199.png)
+
+</details>
+
+#### Programming the Automatic Computing Engine to beat an average chess player will probably be quite easy
+"...the ACE to win against an average player."  
+https://www.vordenker.de/downloads/turing-vorlesung.pdf#page=13  
+ISO date: 1947-02-20
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Alan Turing, 1947-02-20](screenshots/alan-turing/1947-02-20-200.png)
+
+</details>
+
 ## u/meltbox (r/BetterOffline)
 
 ### 2026
