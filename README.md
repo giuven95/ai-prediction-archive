@@ -2274,6 +2274,58 @@ ISO date: 1947-02-20
 
 </details>
 
+## Herbert Simon and Allen Newell
+
+### 1957
+
+#### A computer will become world chess champion by 1967 unless the rules prevent it from competing
+"...be the world’s chess champion..."  
+https://home.mis.u-picardie.fr/~furst/docs/Newell_Simon_Heuristic_Problem_Solving_1958.pdf#page=7  
+ISO date: 1957-11-14
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Herbert Simon and Allen Newell, 1957-11-14](screenshots/herbert-simon-and-allen-newell/1957-11-14-201.png)
+
+</details>
+
+#### By 1967, a computer will discover and prove an important new theorem in mathematics
+"...discover and prove an important new mathematical theorem."  
+https://home.mis.u-picardie.fr/~furst/docs/Newell_Simon_Heuristic_Problem_Solving_1958.pdf#page=7  
+ISO date: 1957-11-14
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Herbert Simon and Allen Newell, 1957-11-14](screenshots/herbert-simon-and-allen-newell/1957-11-14-202.png)
+
+</details>
+
+#### By 1967, a computer will compose music that critics regard as having considerable artistic merit
+"...write music [...] possessing considerable aesthetic value."  
+https://home.mis.u-picardie.fr/~furst/docs/Newell_Simon_Heuristic_Problem_Solving_1958.pdf#page=7  
+ISO date: 1957-11-14
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Herbert Simon and Allen Newell, 1957-11-14](screenshots/herbert-simon-and-allen-newell/1957-11-14-203.png)
+
+</details>
+
+#### By 1967, most theories in psychology will take the form of computer programs or qualitative descriptions of how those programs work
+"...most theories in psychology [...] computer programs..."  
+https://home.mis.u-picardie.fr/~furst/docs/Newell_Simon_Heuristic_Problem_Solving_1958.pdf#page=7  
+ISO date: 1957-11-14
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Herbert Simon and Allen Newell, 1957-11-14](screenshots/herbert-simon-and-allen-newell/1957-11-14-204.png)
+
+</details>
+
 ## u/meltbox (r/BetterOffline)
 
 ### 2026
