@@ -1944,6 +1944,104 @@ ISO date: 1992-02-15
 
 </details>
 
+## François Chollet
+
+### 2024
+
+#### A model like GPT-5 will probably come out at the end of 2024
+"...something like GPT-5 is going to be released probably at the end of the year."  
+https://preposterousuniverse.com/podcast/2024/06/24/280-francois-chollet-on-deep-learning-and-the-meaning-of-intelligence/  
+ISO date: 2024-06-24
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for François Chollet, 2024-06-24](screenshots/francois-chollet/2024-06-24-177.png)
+
+</details>
+
+#### Chollet expects a model like GPT-5 to offer little improvement over GPT-4
+"...GPT-5 [...] it's not going to be meaningfully better than GPT-4."  
+https://preposterousuniverse.com/podcast/2024/06/24/280-francois-chollet-on-deep-learning-and-the-meaning-of-intelligence/  
+ISO date: 2024-06-24
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for François Chollet, 2024-06-24](screenshots/francois-chollet/2024-06-24-178.png)
+
+</details>
+
+#### Chollet doubts that a large language model will score 80% on ARC within a year
+"...pretty skeptical that we’re going to see an LLM do 80% in a year."  
+https://www.dwarkesh.com/p/francois-chollet  
+ISO date: 2024-06-11
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for François Chollet, 2024-06-11](screenshots/francois-chollet/2024-06-11-179.png)
+
+</details>
+
+#### Chollet aims to release ARC 2.0 later in 2024
+"...we want to [...] release an ARC 2.0 version later this year."  
+https://www.dwarkesh.com/p/francois-chollet  
+ISO date: 2024-06-11
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for François Chollet, 2024-06-11](screenshots/francois-chollet/2024-06-11-180.png)
+
+</details>
+
+### 2020
+
+#### By the time AI matches humans on ARC, it will probably be close to human levels of fluid intelligence
+"...by the time we have human parity, we will have AI systems [...] probably pretty close to human level in terms of general fluid intelligence..."  
+https://www.youtube.com/watch?v=PUAdj3w3wO4&t=7109s  
+ISO date: 2020-08-30
+
+<details>
+<summary>View transcript screenshot</summary>
+
+![Highlighted transcript for François Chollet, 2020-08-30](screenshots/francois-chollet/2020-08-30-181.png)
+
+[Transcript](https://lawwu.github.io/transcripts/transcript_PUAdj3w3wO4.html)
+
+</details>
+
+### 2019
+
+#### Commercial robotaxis without safety drivers won’t be available to the general public before 2023
+"In 2018 I made a bet predicting robotaxis with no safety drivers would not be deployed commercially to the general public before 2023"  
+https://x.com/fchollet/status/1150068345208594433  
+ISO date: 2019-07-13
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for François Chollet, 2019-07-13](screenshots/francois-chollet/2019-07-13-182.png)
+
+[Embedded post](https://threadreaderapp.com/thread/1150066871623794693.html)
+
+</details>
+
+### 2017
+
+#### Even with millions of examples, the deep learning methods of 2017 won’t generate a codebase from a product description
+"Even with this data, you could not train a deep learning model to simply read a product description and generate the appropriate codebase."  
+https://blog.keras.io/the-limitations-of-deep-learning.html  
+ISO date: 2017-07-17
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for François Chollet, 2017-07-17](screenshots/francois-chollet/2017-07-17-183.png)
+
+</details>
+
 ## u/meltbox (r/BetterOffline)
 
 ### 2026
