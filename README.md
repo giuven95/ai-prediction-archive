@@ -1798,6 +1798,152 @@ ISO date: 1996-12-27
 
 </details>
 
+## Ray Kurzweil
+
+### 2015
+
+#### Self-driving cars will be ubiquitous within ten years
+"Google self-driving cars [...] Within ten years they will be ubiquitous."  
+https://www.thekurzweillibrary.com/genius-ray-kurzweil-how-the-world-will-change  
+ISO date: 2015-08-27
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ray Kurzweil, 2015-08-27](screenshots/ray-kurzweil/2015-08-27-166.png)
+
+</details>
+
+### 2006
+
+#### By the mid-2020s, researchers will have detailed mathematical models and computer simulations of every region of the human brain
+"...we will have detailed mathematical models and computer simulations of all of the regions of the brain by the mid 2020s."  
+https://www.thekurzweillibrary.com/acm-ubiquity-interviews-ray-kurzweil  
+ISO date: 2006-01-11
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ray Kurzweil, 2006-01-11](screenshots/ray-kurzweil/2006-01-11-167.png)
+
+</details>
+
+### 2000
+
+#### By 2020, people will learn mostly from AI tutors
+"Most learning will be conducted through intelligent, simulated, software-based teachers."  
+https://www.machinedesign.com/archive/article/21814872/peering-over-the-horizon  
+ISO date: 2000-09-21
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ray Kurzweil, 2000-09-21](screenshots/ray-kurzweil/2000-09-21-168.png)
+
+</details>
+
+#### By 2020, people will interact with computers mostly through gestures and spoken conversation
+"Most interaction with computers will be through physical gestures and two-way natural-language spoken communication."  
+https://www.machinedesign.com/archive/article/21814872/peering-over-the-horizon  
+ISO date: 2000-09-21
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ray Kurzweil, 2000-09-21](screenshots/ray-kurzweil/2000-09-21-169.png)
+
+</details>
+
+### 1999
+
+#### By 2009, people will dictate most of the text they create
+"The majority of text will be created using continuous speech recognition."  
+https://www.mackenty.com/stever/kan/raycw.html  
+ISO date: 1999-01-18
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ray Kurzweil, 1999-01-18](screenshots/ray-kurzweil/1999-01-18-170.png)
+
+</details>
+
+#### By 2004, translating conversations between languages will be a common mobile phone feature
+"...a common feature of your cell phone will be the ability to translate..."  
+https://www.mackenty.com/stever/kan/raycw.html  
+ISO date: 1999-01-18
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ray Kurzweil, 1999-01-18](screenshots/ray-kurzweil/1999-01-18-171.png)
+
+</details>
+
+#### By 2019, reliable robots that clean and do other household chores will be ubiquitous
+"2019 [...] Household robots for performing cleaning and other chores are now ubiquitous and reliable."  
+https://www.theguardian.com/books/1999/jan/16/books.guardianreview12  
+ISO date: 1999-01-16
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ray Kurzweil, 1999-01-16](screenshots/ray-kurzweil/1999-01-16-172.png)
+
+</details>
+
+#### By 2019, most roads will have automated driving systems installed
+"2019 [...] Automated driving systems are now installed in most roads."  
+https://www.theguardian.com/books/1999/jan/16/books.guardianreview12  
+ISO date: 1999-01-16
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ray Kurzweil, 1999-01-16](screenshots/ray-kurzweil/1999-01-16-173.png)
+
+</details>
+
+### 1997
+
+#### By 2019, genetic algorithms will be the standard way to connect neurons in artificial neural networks
+"...2019 [...] The standard process for wiring machine-based neural nets uses a similar genetic evolutionary algorithm."  
+https://infinite.mit.edu/video/ray-kurzweil-age-spiritual-machines%E2%80%9D-god-and-computers-minds-machines-and-metaphysics-ai-lab/  
+ISO date: 1997-12-03
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ray Kurzweil, 1997-12-03](screenshots/ray-kurzweil/1997-12-03-174.png)
+
+</details>
+
+#### By 2019, the vast majority of transactions will involve a simulated person
+"...2019 [...] The vast majority of transactions include a simulated person..."  
+https://infinite.mit.edu/video/ray-kurzweil-age-spiritual-machines%E2%80%9D-god-and-computers-minds-machines-and-metaphysics-ai-lab/  
+ISO date: 1997-12-03
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ray Kurzweil, 1997-12-03](screenshots/ray-kurzweil/1997-12-03-175.png)
+
+</details>
+
+### 1992
+
+#### As the 2000s begin, voice input will start making keyboards obsolete
+"...through voice for entering text [...] The keyboard will be entering obsolescence as we enter the first decade of the next century."  
+https://www.thekurzweillibrary.com/the-future-of-libraries-part-2-the-end-of-books  
+ISO date: 1992-02-15
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Ray Kurzweil, 1992-02-15](screenshots/ray-kurzweil/1992-02-15-176.png)
+
+</details>
+
 ## u/meltbox (r/BetterOffline)
 
 ### 2026
