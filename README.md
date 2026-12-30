@@ -2326,6 +2326,180 @@ ISO date: 1957-11-14
 
 </details>
 
+## Daniel Litt
+
+### 2026
+
+#### With AI, the next five years will produce more mathematics than the previous thousand, and most of it will go unread
+"More mathematics than has been produced in the last thousand years will be produced in the next five years..."  
+https://www.youtube.com/watch?v=QnXQ1spYCfY  
+ISO date: 2026-12-23
+
+<details>
+<summary>View source text in reader mode</summary>
+
+![Highlighted passage for Daniel Litt, 2026-12-23](screenshots/daniel-litt/2026-12-23-205.png)
+
+</details>
+
+#### Litt doubts AI will solve the Riemann hypothesis by the end of 2026
+"End of 2026 seems pretty unlikely."  
+https://x.com/littmath/status/2087020242811941246  
+ISO date: 2026-08-11
+
+<details>
+<summary>View source text in reader mode</summary>
+
+![Highlighted passage for Daniel Litt, 2026-08-11](screenshots/daniel-litt/2026-08-11-206.png)
+
+</details>
+
+#### Litt expects AI tools to be much more useful in arithmetic and algebraic geometry by the time his June interview airs
+"By the time this video is out, I expect them to be much more useful..."  
+https://www.youtube.com/watch?v=Ya23XsjcjFc&t=1107s  
+ISO date: 2026-08-07
+
+<details>
+<summary>View source text in reader mode</summary>
+
+![Highlighted transcript for Daniel Litt, 2026-08-07](screenshots/daniel-litt/2026-08-07-207.png)
+
+[Transcript](https://ceointerviews.ai/interview/3159525/)
+
+</details>
+
+#### Litt thinks AI could plausibly produce correct 30- or 40-page mathematical arguments by June 2027
+"...30-page arguments or 40-page arguments that are correct."  
+https://www.youtube.com/watch?v=Ya23XsjcjFc&t=393s  
+ISO date: 2026-08-07
+
+<details>
+<summary>View source text in reader mode</summary>
+
+![Highlighted transcript for Daniel Litt, 2026-08-07](screenshots/daniel-litt/2026-08-07-208.png)
+
+[Transcript](https://ceointerviews.ai/interview/3159525/)
+
+</details>
+
+#### Litt would be somewhat surprised if AI found a counterexample to a conjecture like Collatz in 2026
+"I would be a bit surprised to see a model generate a counterexample to a conjecture like that, you know, let's say this year."  
+https://www.youtube.com/watch?v=MaOLt7gr7xY&t=1178s  
+ISO date: 2026-07-31
+
+<details>
+<summary>View source text in reader mode</summary>
+
+![Highlighted transcript for Daniel Litt, 2026-07-31](screenshots/daniel-litt/2026-07-31-209.png)
+
+[Transcript](https://ceointerviews.ai/interview/3159529/)
+
+</details>
+
+#### AI models will likely start solving open conjectures of modest interest on their own by late 2026
+"...resolve "mildly interesting" open conjectures, say by late 2026."  
+https://www.daniellitt.com/blog/2026/2/20/mathematics-in-the-library-of-babel/  
+ISO date: 2026-02-21
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Daniel Litt, 2026-02-21](screenshots/daniel-litt/2026-02-21-210.png)
+
+</details>
+
+#### Litt initially expected autonomous AI research to rival some work by leading mathematicians by 2040, but saw 2030 as unlikely
+"...the best human mathematicians by 2040, but it seemed unlikely that this would occur by 2030."  
+https://www.daniellitt.com/blog/2026/2/20/mathematics-in-the-library-of-babel/  
+ISO date: 2026-02-21
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Daniel Litt, 2026-02-21](screenshots/daniel-litt/2026-02-21-211.png)
+
+</details>
+
+#### Litt initially expected AI to solve two or three of the ten First Proof problems and thought four or five plausible
+"...my weak expectation was 2-3 but 4-5 wouldn’t shock me."  
+https://x.com/littmath/status/2022810220917866559  
+ISO date: 2026-02-14
+
+<details>
+<summary>View source text in reader mode</summary>
+
+![Highlighted passage for Daniel Litt, 2026-02-14](screenshots/daniel-litt/2026-02-14-212.png)
+
+</details>
+
+#### Litt’s median forecast is that AI will solve no Millennium Prize Problems autonomously in the next ten years
+"My prediction is that zero will be solved autonomously by an AI in the next ten years."  
+https://epoch.ai/epoch-after-hours/daniel-litt-ai-math-capabilities-could-be-jagged-for-a-long-time#will-ai-solve-millennium-prize-problems-005950  
+ISO date: 2026-01-29
+
+<details>
+<summary>View transcript screenshot</summary>
+
+![Highlighted transcript for Daniel Litt, 2026-01-29](screenshots/daniel-litt/2026-01-29-213.png)
+
+</details>
+
+### 2025
+
+#### Litt would not be surprised if AI solved all ten sample FrontierMath problems by the end of 2025
+"...I would not be surprised if all of them were solved by the end of the year."  
+https://www.youtube.com/watch?v=pJmGPRmS2D4&t=1373s  
+ISO date: 2025-08-18
+
+<details>
+<summary>View source text in reader mode</summary>
+
+![Highlighted transcript for Daniel Litt, 2025-08-18](screenshots/daniel-litt/2025-08-18-214.png)
+
+[Transcript](https://epochai.substack.com/p/ai-math-chat-1-thinking-smarter-not)
+
+</details>
+
+#### Litt bets 3 to 1 against AI independently producing Annals-level number theory papers by 2030 for $100,000 or less per paper
+"...AI will not be able to autonomously produce papers I judge to be at the level of a 2025 Annals paper by 2030."  
+https://bsky.app/profile/littmath.bsky.social/post/3lpnj22b2ak2d  
+ISO date: 2025-05-21
+
+<details>
+<summary>View source text in reader mode</summary>
+
+![Highlighted passage for Daniel Litt, 2025-05-21](screenshots/daniel-litt/2025-05-21-215.png)
+
+[Wager terms](https://x.com/tamaybes/status/1899262088369106953)
+
+</details>
+
+#### By the end of 2025, reasoning models will regularly help mathematicians find and combine known results
+"I expect them to be regularly useful at this kind of thing by the end of the year."  
+https://x.com/littmath/status/1898461348633165921  
+ISO date: 2025-03-08
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Daniel Litt, 2025-03-08](screenshots/daniel-litt/2025-03-08-216.png)
+
+[Thread](https://threadreaderapp.com/thread/1898461323391815820#tweet_18)
+
+</details>
+
+#### Widespread adoption of machine-checkable proofs will likely wait until computers can formalize papers written in English on the spot
+"I think it basically won’t happen until the computer can read an English language paper and formalize it on the spot."  
+https://bsky.app/profile/littmath.bsky.social/post/3lepvhvyotc2m  
+ISO date: 2025-01-02
+
+<details>
+<summary>View source text in reader mode</summary>
+
+![Highlighted passage for Daniel Litt, 2025-01-02](screenshots/daniel-litt/2025-01-02-217.png)
+
+</details>
+
 ## u/meltbox (r/BetterOffline)
 
 ### 2026
