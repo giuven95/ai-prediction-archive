@@ -784,8 +784,8 @@ ISO date: 2024-10-13
 
 </details>
 
-#### Musk is likely to miss his robotaxi target again
-"Back in 2019, Musk announced a million robotaxis would be on the road in 2020. They never arrived then, and likely won't this time either."  
+#### Musk is likely to miss his robotaxi target
+"...likely won't this time..."  
 https://disconnect.blog/elon-musks-cybercab-recycles-a-decade-broken-promises/  
 ISO date: 2024-10-11
 
@@ -1141,8 +1141,8 @@ ISO date: 2025-10-14
 </details>
 
 #### OpenAI had planned to release its open-weight model the week of July 14, 2025
-"we planned to launch our open-weight model next week. we are delaying it..."  
-https://www.businessinsider.com/sam-altman-openai-delay-open-weight-model-run-safety-tests-2025-7  
+"we planned to launch our open-weight model next week."  
+https://x.com/sama/status/1943837550369812814  
 ISO date: 2025-07-12
 
 <details>
@@ -1525,6 +1525,180 @@ ISO date: 2017-01-12
 <summary>View source screenshot</summary>
 
 ![Highlighted passage for Rodney Brooks, 2017-01-12](screenshots/rodney-brooks/2017-01-12-146.png)
+
+</details>
+
+## Elon Musk
+
+### 2025
+
+#### Tesla expects to operate robotaxis in eight to ten metro areas by the end of 2025 if regulators approve
+"...about eight to ten metro areas by the end of the year. It depends on various regulatory approvals."  
+https://tickertrends.io/transcripts/TSLA/Q3-earnings-transcript-2025  
+ISO date: 2025-10-22
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Elon Musk, 2025-10-22](screenshots/elon-musk/2025-10-22-147.png)
+
+</details>
+
+#### xAI will publish the first beta of Grokipedia in two weeks
+"Version 0.1 early beta of Grokipedia will be published in 2 weeks"  
+https://x.com/elonmusk/status/1974698202625679361  
+ISO date: 2025-10-05
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Elon Musk, 2025-10-05](screenshots/elon-musk/2025-10-05-148.png)
+
+[Embedded post](https://gagadget.com/en/677463-officially-the-early-beta-version-of-grokipedia-will-launch-in-two-weeks/)
+
+</details>
+
+#### xAI will open-source Grok 3 in about six months
+"Grok 3 will be made open source in about 6 months."  
+https://x.com/elonmusk/status/1959379349322313920  
+ISO date: 2025-08-23
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Elon Musk, 2025-08-23](screenshots/elon-musk/2025-08-23-149.png)
+
+[Embedded post](https://gagadget.com/en/671065-musk-made-grok-25-open-source-now-anyone-can-download-and-improve-ai/)
+
+</details>
+
+#### Grok 5 will come out before the end of 2025
+"Grok 5 will be out before the end of this year and it will be crushingly good"  
+https://x.com/elonmusk/status/1953515379688714697  
+ISO date: 2025-08-07
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Elon Musk, 2025-08-07](screenshots/elon-musk/2025-08-07-150.png)
+
+[Embedded post](https://www.nextbigfuture.com/2025/08/xai-grok-4-still-ahead-on-arc-agi2-benchmark-versus-gpt5.html)
+
+</details>
+
+#### Several thousand Optimus robots will be doing useful work in Tesla factories by the end of 2025
+"Will those several thousand Optimus robots be doing useful things by the end of the year? Yes, I'm confident they will."  
+https://www.youtube.com/watch?v=Gub5qCTutZo&t=1212s  
+ISO date: 2025-01-29
+
+<details>
+<summary>View transcript screenshot</summary>
+
+![Highlighted transcript for Elon Musk, 2025-01-29](screenshots/elon-musk/2025-01-29-151.png)
+
+[Transcript](https://elonmuskarchive.org/video/tesla-earnings-q4-2024)
+
+</details>
+
+### 2024
+
+#### Tesla will likely get approval for supervised Full Self-Driving in Europe and China by the end of 2024
+"...regulatory approval of the Tesla supervised FSD in Europe, China [...] I think we're likely to receive that before the end of the year."  
+https://www.youtube.com/watch?v=ktkCRVxTuEI&t=2758s  
+ISO date: 2024-07-23
+
+<details>
+<summary>View transcript screenshot</summary>
+
+![Highlighted transcript for Elon Musk, 2024-07-23](screenshots/elon-musk/2024-07-23-152.png)
+
+[Transcript](https://elonmuskarchive.org/video/tesla-earnings-q2-2024)
+
+</details>
+
+#### Grok 3 will arrive by the end of 2024
+"Grok 3 end of year after training on 100k H100s should be really something special"  
+https://x.com/elonmusk/status/1807643760584708363  
+ISO date: 2024-07-01
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Elon Musk, 2024-07-01](screenshots/elon-musk/2024-07-01-153.png)
+
+[Embedded post](https://businessdor.com/elon-musk-hints-how-much-grok-ai-chatbot-training-costs/)
+
+</details>
+
+#### Tesla may start selling Optimus robots to outside customers by the end of 2025
+"I think we may be able to sell it externally by the end of next year. These are just guesses."  
+https://www.youtube.com/watch?v=o81Rs-w3YMY&t=1069s  
+ISO date: 2024-04-23
+
+<details>
+<summary>View transcript screenshot</summary>
+
+![Highlighted transcript for Elon Musk, 2024-04-23](screenshots/elon-musk/2024-04-23-154.png)
+
+[Transcript](https://elonmuskarchive.org/video/tesla-earnings-q1-2024)
+
+</details>
+
+### 2022
+
+#### Tesla aims to start mass production of its dedicated robotaxi in 2024
+"We are aiming for volume production in 2024."  
+https://stockanalysis.com/stocks/tsla/transcripts/19041-q1-2022/  
+ISO date: 2022-04-20
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Elon Musk, 2022-04-20](screenshots/elon-musk/2022-04-20-155.png)
+
+</details>
+
+### 2019
+
+#### Tesla will have more than a million robotaxis on the road in 2020
+"...next year for sure, we'll have over a million robotaxis on the road..."  
+https://techcrunch.com/2019/04/22/tesla-plans-to-launch-a-robotaxi-network-in-2020/  
+ISO date: 2019-04-22
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Elon Musk, 2019-04-22](screenshots/elon-musk/2019-04-22-156.png)
+
+</details>
+
+### 2016
+
+#### Tesla aims to demonstrate a fully autonomous drive from Los Angeles to New York by the end of 2017
+"...full autonomy all the way from LA to New York. [...] by the end of next year without the need for a single touch..."  
+https://www.youtube.com/watch?v=-vjGEEF_p5E&t=377s  
+ISO date: 2016-10-19
+
+<details>
+<summary>View transcript screenshot</summary>
+
+![Highlighted transcript for Elon Musk, 2016-10-19](screenshots/elon-musk/2016-10-19-157.png)
+
+[Transcript](https://www.elonmuskarchive.org/video/tesla-full-self-driving-hardware-press-call-2016)
+
+</details>
+
+#### In about two years, Tesla owners should be able to summon their cars from across the country
+"In ~2 years, summon should work anywhere connected by land & not blocked by borders, eg you're in LA and the car is in NY"  
+https://x.com/elonmusk/status/686279251293777920  
+ISO date: 2016-01-10
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Elon Musk, 2016-01-10](screenshots/elon-musk/2016-01-10-158.png)
+
+[Embedded post](https://www.engadget.com/2016-01-10-tesla-summon-anywhere-by-2018.html)
 
 </details>
 
