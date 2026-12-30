@@ -1702,6 +1702,102 @@ ISO date: 2016-01-10
 
 </details>
 
+## Eliezer Yudkowsky
+
+### 2023
+
+#### Yudkowsky gives AI a 16% chance of reaching the gold medal threshold at the International Mathematical Olympiad by 2025
+"...Paul’s 8% versus my 16% for an AI getting gold on International Mathematics Olympics problem set by, I believe, 2025."  
+https://www.dwarkesh.com/p/eliezer-yudkowsky  
+ISO date: 2023-04-06
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Eliezer Yudkowsky, 2023-04-06](screenshots/eliezer-yudkowsky/2023-04-06-159.png)
+
+</details>
+
+### 2021
+
+#### Yudkowsky tentatively guesses that AGI will kill everyone before self-driving cars become commercially available
+"I expect AGI to kill everyone before self-driving cars are commercialized. [...] maybe strike “expect” and put in [...] “would very tentatively guess that”."  
+https://intelligence.org/2021/11/18/ngo-and-yudkowsky-on-ai-capability-gains/  
+ISO date: 2021-11-18
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Eliezer Yudkowsky, 2021-11-18](screenshots/eliezer-yudkowsky/2021-11-18-160.png)
+
+</details>
+
+### 2001
+
+#### The Singularity will happen between 2005 and 2020, most likely from 2008 to 2010
+"2005-2020 peak at 2008-2010"  
+http://sl4.org/archive/0106/1491.html  
+ISO date: 2001-06-12
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Eliezer Yudkowsky, 2001-06-12](screenshots/eliezer-yudkowsky/2001-06-12-161.png)
+
+</details>
+
+#### At the current rate of progress, Yudkowsky estimates that AI will bring about the Singularity in 2020
+"...without further intervention, if progress continues at the current pace. [...] For example, AI is 2020 CRNS while nanotech is 2010 CRNS."  
+https://museum.netstalking.org/storage/cyberlib/lib/critica/sing/singplan.html#nav_crns  
+ISO date: 2001-04-25
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Eliezer Yudkowsky, 2001-04-25](screenshots/eliezer-yudkowsky/2001-04-25-162.png)
+
+</details>
+
+#### An AI at the Singularity Institute or Webmind will rapidly surpass human intelligence within about ten years
+"...a hard takeoff occurs in SIAI's or Webmind's basement sometime in the next ten years or so."  
+http://sl4.org/archive/0101/0452.html  
+ISO date: 2001-01-24
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Eliezer Yudkowsky, 2001-01-24](screenshots/eliezer-yudkowsky/2001-01-24-163.png)
+
+</details>
+
+### 1997
+
+#### If estimates keep moving earlier by one year each year, the Singularity should happen in 2008
+"That is, each year the projection moves up by one year. If this continues, the Singularity should occur in 2008."  
+http://extropians.weidai.com/extropians.4Q97/0142.html  
+ISO date: 1997-10-05
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Eliezer Yudkowsky, 1997-10-05](screenshots/eliezer-yudkowsky/1997-10-05-164.png)
+
+</details>
+
+### 1996
+
+#### Yudkowsky revises his estimate for the Singularity to 2025
+"The Singularity in 2035 is totally outdated. My most recent calculations show 2025."  
+http://extropians.weidai.com/extropians.96/4858.html  
+ISO date: 1996-12-27
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Eliezer Yudkowsky, 1996-12-27](screenshots/eliezer-yudkowsky/1996-12-27-165.png)
+
+</details>
+
 ## u/meltbox (r/BetterOffline)
 
 ### 2026
