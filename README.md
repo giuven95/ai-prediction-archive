@@ -2042,6 +2042,130 @@ ISO date: 2017-07-17
 
 </details>
 
+## Douglas Hofstadter
+
+### 2023
+
+#### AI could soon become far more intelligent than humans
+"...very soon they're going to be, they may very well be more intelligent than us and far more intelligent than us."  
+https://www.buzzsprout.com/222312/episodes/13125914-doug-hofstadter-reflections-on-ai  
+ISO date: 2023-06-29
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Douglas Hofstadter, 2023-06-29](screenshots/douglas-hofstadter/2023-06-29-184.png)
+
+</details>
+
+### 2018
+
+#### Machines will need human-like ideas, emotions and experiences to excel at translating humor and literature
+"...translating jokes, puns, screenplays, novels, poems [...] only when machines are as filled with ideas, emotions, and experiences as human beings are."  
+https://www.theatlantic.com/technology/archive/2018/01/the-shallowness-of-google-translate/551570/  
+ISO date: 2018-01-30
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Douglas Hofstadter, 2018-01-30](screenshots/douglas-hofstadter/2018-01-30-185.png)
+
+[Reprinted excerpt](https://new-savanna.blogspot.com/2018/08/douglas-hofstadter-on-limitations-of.html)
+
+</details>
+
+### 2014
+
+#### Google Translate’s word-based approach will never produce polished translations
+"And I know it’ll never produce polished [translated] text, because real translating involves understanding what is being said..."  
+https://afflictor.com/2014/02/13/artificial-intelligence-is-a-slippery-term/  
+ISO date: 2014-02-13
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Douglas Hofstadter, 2014-02-13](screenshots/douglas-hofstadter/2014-02-13-186.png)
+
+</details>
+
+### 2008
+
+#### Hofstadter doubts the technological Singularity will happen in the next two centuries
+"It might happen someday, but [...] I doubt it will happen in the next couple of centuries."  
+https://spectrum.ieee.org/tech-luminaries-address-singularity  
+ISO date: 2008-06-01
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Douglas Hofstadter, 2008-06-01](screenshots/douglas-hofstadter/2008-06-01-187.png)
+
+</details>
+
+### 1995
+
+#### A machine will need firsthand experience of the world to compose brilliant music
+"It would have to acquire its abilities by struggling in the world. By failing, succeeding, and socializing."  
+https://www.wired.com/1995/11/kelly/  
+ISO date: 1995-11-01
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Douglas Hofstadter, 1995-11-01](screenshots/douglas-hofstadter/1995-11-01-188.png)
+
+</details>
+
+#### An early version of Letter Spirit, a program that designs letters in a consistent style, may be ready in about two years
+"It is currently somewhere between a sketch and a working program, and in perhaps a couple of years a preliminary version will exist."  
+https://web.cs.ucla.edu/~klinger/hofstadter.html  
+ISO date: 1995-07-22
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Douglas Hofstadter, 1995-07-22](screenshots/douglas-hofstadter/1995-07-22-189.png)
+
+</details>
+
+### 1979
+
+#### A program that can beat anyone at chess will need general intelligence
+"...they will not be exclusively chess players."  
+https://imagineworld.net/corpus/0_self-orient/identity-continuity/self-reference/godel-escher-bach/node-book_godel-escher-bach_chapter-19-artificial-intelligence-prospects/#ten-questions-and-speculations  
+ISO date: 1979-04-01
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Douglas Hofstadter, 1979-04-01](screenshots/douglas-hofstadter/1979-04-01-190.png)
+
+</details>
+
+#### Without a calculator, a machine that passes the Turing test may add numbers as slowly as a person
+"...may well add as slowly as you or I do..."  
+https://imagineworld.net/corpus/0_self-orient/identity-continuity/self-reference/godel-escher-bach/node-book_godel-escher-bach_chapter-19-artificial-intelligence-prospects/#ten-questions-and-speculations  
+ISO date: 1979-04-01
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Douglas Hofstadter, 1979-04-01](screenshots/douglas-hofstadter/1979-04-01-191.png)
+
+</details>
+
+#### Changing internal parameters won’t let an intelligent program switch freely between personalities
+"...will not be able to flit between personalities."  
+https://imagineworld.net/corpus/0_self-orient/identity-continuity/self-reference/godel-escher-bach/node-book_godel-escher-bach_chapter-19-artificial-intelligence-prospects/#ten-questions-and-speculations  
+ISO date: 1979-04-01
+
+<details>
+<summary>View source screenshot</summary>
+
+![Highlighted passage for Douglas Hofstadter, 1979-04-01](screenshots/douglas-hofstadter/1979-04-01-192.png)
+
+</details>
+
 ## u/meltbox (r/BetterOffline)
 
 ### 2026
