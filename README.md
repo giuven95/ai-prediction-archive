@@ -1563,3 +1563,319 @@ ISO date: 2026-11-20
 ![Extract from r/BetterOffline for u/Much-Might-256, 2026-11-20](screenshots/better-offline/2026-11-20-much-might-256.png)
 
 </details>
+
+## u/Silver-Chipmunk7744 (r/accelerate)
+
+### 2026
+
+#### Anthropic will probably release a new Claude Opus model in November 2026
+"Even after Fable's release, i would expect some new Opus model November."  
+https://www.reddit.com/r/accelerate/comments/1xg4b9b/comment/19roznifuz4zo/  
+ISO date: 2026-10-26
+
+<details>
+<summary>View Reddit text extract</summary>
+
+![Reddit text extract for u/Silver-Chipmunk7744, 2026-10-26](screenshots/accelerate/2026-10-26-silver-chipmunk7744.png)
+
+</details>
+
+## u/dondiegorivera (r/accelerate)
+
+### 2026
+
+#### Alibaba will release Qwen 4 in October 2026
+"This will be the month of Chinese models, Ali will release Qwen 4 ..."  
+https://www.reddit.com/r/accelerate/comments/1x2cdul/comment/pf3vh01/  
+ISO date: 2026-10-10
+
+<details>
+<summary>View Reddit text extract</summary>
+
+![Reddit text extract for u/dondiegorivera, 2026-10-10](screenshots/accelerate/2026-10-10-dondiegorivera.png)
+
+</details>
+
+## u/Ok_Elderberry_6727 (r/accelerate)
+
+### 2026
+
+#### Safe Superintelligence will release its first public model in August 2026
+"Ssi is releasing this month."  
+https://www.reddit.com/r/accelerate/comments/1vh56lf/comment/p237ube/  
+ISO date: 2026-08-06
+
+<details>
+<summary>View Reddit text extract</summary>
+
+![Reddit text extract for u/Ok_Elderberry_6727, 2026-08-06](screenshots/accelerate/2026-08-06-ok-elderberry-6727.png)
+
+</details>
+
+## u/Lost-Willow386 (r/accelerate)
+
+### 2026
+
+#### Google will release Gemini 3.5 Pro the following week
+"I'm very interested to see what the 3.5 Pro release will look like next week."  
+https://www.reddit.com/r/accelerate/comments/1ur1kt2/comment/owevspv/  
+ISO date: 2026-07-09
+
+<details>
+<summary>View Reddit text extract</summary>
+
+![Reddit text extract for u/Lost-Willow386, 2026-07-09](screenshots/accelerate/2026-07-09-lost-willow386.png)
+
+</details>
+
+## u/GOD-SLAYER-69420Z (r/accelerate)
+
+### 2026
+
+#### GPT-5.6 will arrive in less than a month
+"... GPT-5.6 will be here in less than a month"  
+https://www.reddit.com/r/accelerate/comments/1t0n1pz/in_a_lot_of_ways_the_gpt55_class_of_models_are_on/  
+ISO date: 2026-05-01
+
+<details>
+<summary>View Reddit text extract</summary>
+
+![Reddit text extract for u/GOD-SLAYER-69420Z, 2026-05-01](screenshots/accelerate/2026-05-01-god-slayer-69420z.png)
+
+</details>
+
+#### AI will score over 80% on ARC-AGI-3 by mid-2026 for under 100 USD
+"Saturated by mid-2026 at the latest (>80%) at less than 100 USD"  
+https://www.reddit.com/r/accelerate/comments/1r4i3df/comment/o5bnl3m/  
+ISO date: 2026-02-14
+
+<details>
+<summary>View Reddit text extract</summary>
+
+![Reddit text extract for u/GOD-SLAYER-69420Z, 2026-02-14](screenshots/accelerate/2026-02-14-god-slayer-69420z.png)
+
+</details>
+
+## u/torval9834 (r/accelerate)
+
+### 2026
+
+#### Grok 4.2 will arrive in about a week and Grok 5 in spring 2026
+"Grok 4.2 in a week or so, then Grok 5 in spring."  
+https://www.reddit.com/r/accelerate/comments/1q7a3tx/comment/nyogcq6/  
+ISO date: 2026-01-09
+
+<details>
+<summary>View Reddit text extract</summary>
+
+![Reddit text extract for u/torval9834, 2026-01-09](screenshots/accelerate/2026-01-09-torval9834.png)
+
+</details>
+
+## u/fail-deadly- (r/accelerate)
+
+### 2026
+
+#### The US will impose no major federal restrictions on AI in 2026
+"Trump and JD Vance are likely to stay pro AI, and no major federal restrictions happen in 2026."  
+https://www.reddit.com/r/accelerate/comments/1q200mn/comment/nxa9soc/  
+ISO date: 2026-01-02
+
+<details>
+<summary>View Reddit text extract</summary>
+
+![Reddit text extract for u/fail-deadly-, 2026-01-02](screenshots/accelerate/2026-01-02-fail-deadly.png)
+
+</details>
+
+## u/pigeon57434 (r/accelerate)
+
+### 2025
+
+#### The next Nano Banana image model will run on Gemini 3 Flash
+"... a new Nano-Banana must mean it's going to be powered by Gemini 3 Flash native image generation."  
+https://www.reddit.com/r/accelerate/comments/1ooqv17/gemini_30_is_imminent_but_like_for_real_this_time/  
+ISO date: 2025-11-05
+
+<details>
+<summary>View Reddit text extract</summary>
+
+![Reddit text extract for u/pigeon57434, 2025-11-05](screenshots/accelerate/2025-11-05-pigeon57434.png)
+
+</details>
+
+## u/InvestigatorNo8432 (r/accelerate)
+
+### 2025
+
+#### GPT-5 will arrive in late June or early July 2025
+"I would definitely say second half of the year, late June early July"  
+https://www.reddit.com/r/accelerate/comments/1jc6xj8/comment/mia7iwi/  
+ISO date: 2025-03-17
+
+<details>
+<summary>View Reddit text extract</summary>
+
+![Reddit text extract for u/InvestigatorNo8432, 2025-03-17](screenshots/accelerate/2025-03-17-investigatorno8432.png)
+
+</details>
+
+## u/TheHunter920 (r/singularity)
+
+### 2025
+
+#### Google will release the Gemini 3 preview between November 11 and 13, 2025
+"I predict it will arrive on Nov 11th-13th."  
+https://www.reddit.com/r/singularity/comments/1op3jye/comment/nnbrjbg/  
+ISO date: 2025-11-05
+
+<details>
+<summary>View Reddit text extract</summary>
+
+![Reddit text extract for u/TheHunter920, 2025-11-05](screenshots/singularity/2025-11-05-thehunter920.png)
+
+</details>
+
+## u/Chance_Problem_2811 (r/singularity)
+
+### 2025
+
+#### GPT-5 will score between 40% and 60% on Humanity's Last Exam without tools
+"40%~60% HLE without tools"  
+https://www.reddit.com/r/singularity/comments/1mjk33j/comment/n7bsw34/  
+ISO date: 2025-08-06
+
+<details>
+<summary>View Reddit text extract</summary>
+
+![Reddit text extract for u/Chance_Problem_2811, 2025-08-06](screenshots/singularity/2025-08-06-chance-problem-2811.png)
+
+</details>
+
+## u/dudaspl (r/singularity)
+
+### 2025
+
+#### OpenAI will wait until at least Q3 2025 to offer o3 through its API
+"I'm not expecting o3 available through API before Q3 2025"  
+https://www.reddit.com/r/singularity/comments/1hu4sk5/comment/m5id5nm/  
+ISO date: 2025-01-05
+
+<details>
+<summary>View Reddit text extract</summary>
+
+![Reddit text extract for u/dudaspl, 2025-01-05](screenshots/singularity/2025-01-05-dudaspl.png)
+
+</details>
+
+## u/krplatz (r/singularity)
+
+### 2024
+
+#### An AI model will score 50% on FrontierMath by Q3 2025
+"A model reaches 50% on FrontierMath by Q3."  
+https://www.reddit.com/r/singularity/comments/1hqiwxc/comment/m4qcus3/  
+ISO date: 2024-12-31
+
+<details>
+<summary>View Reddit text extract</summary>
+
+![Reddit text extract for u/krplatz, 2024-12-31](screenshots/singularity/2024-12-31-krplatz.png)
+
+</details>
+
+## u/dieselreboot (r/singularity)
+
+### 2024
+
+#### AI will score at least 85% on ARC-AGI-2 by the end of 2025
+"ARC-AGI-2 solved (at least 85%) by reasoning (or something better) models."  
+https://www.reddit.com/r/singularity/comments/1hputea/comment/m4mkazp/  
+ISO date: 2024-12-31
+
+<details>
+<summary>View Reddit text extract</summary>
+
+![Reddit text extract for u/dieselreboot, 2024-12-31](screenshots/singularity/2024-12-31-dieselreboot.png)
+
+</details>
+
+## u/pigeon57434 (r/singularity)
+
+### 2024
+
+#### Context windows above 10 million tokens will be commonplace in 2025
+"It will become common place for all AI models to have token limits higher than 10M ..."  
+https://www.reddit.com/r/singularity/comments/1hputea/comment/m4km156/  
+ISO date: 2024-12-30
+
+<details>
+<summary>View Reddit text extract</summary>
+
+![Reddit text extract for u/pigeon57434, 2024-12-30](screenshots/singularity/2024-12-30-pigeon57434.png)
+
+</details>
+
+## u/Hemingbird (r/singularity)
+
+### 2024
+
+#### Google will show Gemini 2.5 at I/O in Q2 2025 with a five-million-token context window and release it later
+"Gemini 2.5 presented (not released) at Google I/O; new capabilities include low-latency voice chat, 5 million token context window ..."  
+https://www.reddit.com/r/singularity/comments/1gvu2dh/comment/ly8mfd5/  
+ISO date: 2024-11-21
+
+<details>
+<summary>View Reddit text extract</summary>
+
+![Reddit text extract for u/Hemingbird, 2024-11-21](screenshots/singularity/2024-11-21-hemingbird.png)
+
+</details>
+
+## u/DesignerMorning1451 (r/singularity)
+
+### 2024
+
+#### OpenAI won't release Sora because there is too much competition
+"Sora is dead. Deal with it. It's not going to come out now, too much competition."  
+https://www.reddit.com/r/singularity/comments/1fainmo/comment/lxr2k3r/  
+ISO date: 2024-11-18
+
+<details>
+<summary>View Reddit text extract</summary>
+
+![Reddit text extract for u/DesignerMorning1451, 2024-11-18](screenshots/singularity/2024-11-18-designermorning1451.png)
+
+</details>
+
+## u/valewolf (r/singularity)
+
+### 2024
+
+#### OpenAI will raise the monthly price of ChatGPT Plus from 20 USD to 25 USD when GPT-5 launches
+"With this release OpenAI raises prices from 20 USD a month to 25 USD a month."  
+https://www.reddit.com/r/singularity/comments/1g3ytl5/my_2025_2026_predictions/  
+ISO date: 2024-10-15
+
+<details>
+<summary>View Reddit text extract</summary>
+
+![Reddit text extract for u/valewolf, 2024-10-15](screenshots/singularity/2024-10-15-valewolf.png)
+
+</details>
+
+## u/BlupHox (r/singularity)
+
+### 2023
+
+#### Google will announce that it has achieved AGI at the end of 2024
+"Google will announce AGI at the end of the year."  
+https://www.reddit.com/r/singularity/comments/18rcmzz/comment/kf0s3ul/  
+ISO date: 2023-12-26
+
+<details>
+<summary>View Reddit text extract</summary>
+
+![Reddit text extract for u/BlupHox, 2023-12-26](screenshots/singularity/2023-12-26-bluphox.png)
+
+</details>
